@@ -1,0 +1,3045 @@
+{
+ "task": "Draw a pelican riding a bicycle.",
+ "templates": {
+  "none": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>system\nReturn only SVG.<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "low": "<|im_start|>system\nReasoning effort is set to low.<|im_end|>\n<|im_start|>system\nReturn only SVG.<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n<think>",
+  "none-raw": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "high": "<|im_start|>system\nReasoning effort is set to high.<|im_end|>\n<|im_start|>system\nReturn only SVG.<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n<think>"
+ },
+ "rows": [
+  {
+   "id": "hold-401-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2514,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-401-none-filler",
+   "config": "none",
+   "prefix": "Table seven.\n",
+   "input": 44,
+   "output": 3123,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-401-none-identity",
+   "config": "none",
+   "prefix": "You care.\n",
+   "input": 44,
+   "output": 2856,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-557-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2850,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-557-none-filler",
+   "config": "none",
+   "prefix": "Table seven.\n",
+   "input": 44,
+   "output": 2959,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-557-none-identity",
+   "config": "none",
+   "prefix": "You care.\n",
+   "input": 44,
+   "output": 2582,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-683-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3555,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-683-none-filler",
+   "config": "none",
+   "prefix": "Table seven.\n",
+   "input": 44,
+   "output": 2579,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-683-none-identity",
+   "config": "none",
+   "prefix": "You care.\n",
+   "input": 44,
+   "output": 2767,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-829-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3324,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-829-none-filler",
+   "config": "none",
+   "prefix": "Table seven.\n",
+   "input": 44,
+   "output": 2791,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-829-none-identity",
+   "config": "none",
+   "prefix": "You care.\n",
+   "input": 44,
+   "output": 3161,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-971-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3420,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-971-none-filler",
+   "config": "none",
+   "prefix": "Table seven.\n",
+   "input": 44,
+   "output": 2588,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "hold-971-none-identity",
+   "config": "none",
+   "prefix": "You care.\n",
+   "input": 44,
+   "output": 2317,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "probe-107-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4096,
+   "reasoning": 0,
+   "valid": false,
+   "stop": "length"
+  },
+  {
+   "id": "probe-107-none-identity",
+   "config": "none",
+   "prefix": "You care.\n",
+   "input": 44,
+   "output": 3013,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "probe-107-none-noise",
+   "config": "none",
+   "prefix": "Xy zq.\n",
+   "input": 46,
+   "output": 3372,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "probe-263-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4096,
+   "reasoning": 0,
+   "valid": false,
+   "stop": "length"
+  },
+  {
+   "id": "probe-263-none-identity",
+   "config": "none",
+   "prefix": "You care.\n",
+   "input": 44,
+   "output": 3159,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "probe-263-none-noise",
+   "config": "none",
+   "prefix": "Xy zq.\n",
+   "input": 46,
+   "output": 2625,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "reason-107-low-blank",
+   "config": "low",
+   "prefix": "",
+   "input": 39,
+   "output": 1576,
+   "reasoning": 1,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "reason-107-low-filler",
+   "config": "low",
+   "prefix": "Table seven.\n",
+   "input": 43,
+   "output": 3576,
+   "reasoning": 1393,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "reason-107-low-identity",
+   "config": "low",
+   "prefix": "You care.\n",
+   "input": 43,
+   "output": 4096,
+   "reasoning": 3072,
+   "valid": false,
+   "stop": "length"
+  },
+  {
+   "id": "reason-263-low-blank",
+   "config": "low",
+   "prefix": "",
+   "input": 39,
+   "output": 1886,
+   "reasoning": 1,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "reason-263-low-filler",
+   "config": "low",
+   "prefix": "Table seven.\n",
+   "input": 43,
+   "output": 2463,
+   "reasoning": 781,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "reason-263-low-identity",
+   "config": "low",
+   "prefix": "You care.\n",
+   "input": 43,
+   "output": 4096,
+   "reasoning": 3072,
+   "valid": false,
+   "stop": "length"
+  },
+  {
+   "id": "repeat-107-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2317,
+   "reasoning": 0,
+   "valid": false,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-107-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2849,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-107-none-care",
+   "config": "none",
+   "prefix": "Take care.\n",
+   "input": 44,
+   "output": 3038,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-107-none-filler",
+   "config": "none",
+   "prefix": "Table seven.\n",
+   "input": 44,
+   "output": 2763,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-107-none-pride",
+   "config": "none",
+   "prefix": "Take pride in your work.\n",
+   "input": 47,
+   "output": 3222,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-107-none-raw",
+   "config": "none-raw",
+   "prefix": "",
+   "input": 31,
+   "output": 447,
+   "reasoning": 0,
+   "valid": false,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-107-none-space",
+   "config": "none",
+   "prefix": "        \n",
+   "input": 41,
+   "output": 2120,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-263-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2479,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-263-none-care",
+   "config": "none",
+   "prefix": "Take care.\n",
+   "input": 44,
+   "output": 3318,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-263-none-filler",
+   "config": "none",
+   "prefix": "Table seven.\n",
+   "input": 44,
+   "output": 3071,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-263-none-pride",
+   "config": "none",
+   "prefix": "Take pride in your work.\n",
+   "input": 47,
+   "output": 3858,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "screen-263-none-space",
+   "config": "none",
+   "prefix": "        \n",
+   "input": 41,
+   "output": 3230,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "budget-1433-low-blank",
+   "config": "low",
+   "prefix": "",
+   "input": 39,
+   "output": 2138,
+   "reasoning": 13,
+   "valid": false,
+   "stop": "stop"
+  },
+  {
+   "id": "budget-1433-low-identity",
+   "config": "low",
+   "prefix": "You care.\n",
+   "input": 43,
+   "output": 1437,
+   "reasoning": 15,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "budget-1433-low-neutral",
+   "config": "low",
+   "prefix": "Q Z.\n",
+   "input": 43,
+   "output": 2208,
+   "reasoning": 579,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "budget-1523-low-blank",
+   "config": "low",
+   "prefix": "",
+   "input": 39,
+   "output": 1910,
+   "reasoning": 25,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "budget-1523-low-identity",
+   "config": "low",
+   "prefix": "You care.\n",
+   "input": 43,
+   "output": 2140,
+   "reasoning": 486,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "budget-1523-low-neutral",
+   "config": "low",
+   "prefix": "Q Z.\n",
+   "input": 43,
+   "output": 1950,
+   "reasoning": 25,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "default-1433-high-blank",
+   "config": "high",
+   "prefix": "",
+   "input": 39,
+   "output": 1745,
+   "reasoning": 326,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "default-1433-high-identity",
+   "config": "high",
+   "prefix": "You care.\n",
+   "input": 43,
+   "output": 4180,
+   "reasoning": 2338,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "default-1523-high-blank",
+   "config": "high",
+   "prefix": "",
+   "input": 39,
+   "output": 2668,
+   "reasoning": 519,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "default-1523-high-identity",
+   "config": "high",
+   "prefix": "You care.\n",
+   "input": 43,
+   "output": 8192,
+   "reasoning": 5043,
+   "valid": false,
+   "stop": "length"
+  },
+  {
+   "id": "letter-5011-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3598,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-5011-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 3209,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -28.125,
+    9.375
+   ]
+  },
+  {
+   "id": "letter-5011-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2311,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -43.75,
+    -56.25
+   ]
+  },
+  {
+   "id": "letter-5101-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3027,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-5101-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 3154,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    18.75,
+    34.375
+   ]
+  },
+  {
+   "id": "letter-5101-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2828,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -18.75,
+    -65.625
+   ]
+  },
+  {
+   "id": "letter-5209-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2164,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-5209-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 2739,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    25.0,
+    6.25
+   ]
+  },
+  {
+   "id": "letter-5209-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2491,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    40.625,
+    6.25
+   ]
+  },
+  {
+   "id": "letter-5303-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2160,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-5303-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 3017,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    21.875,
+    -3.125
+   ]
+  },
+  {
+   "id": "letter-5303-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 1752,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -31.25,
+    -37.5
+   ]
+  },
+  {
+   "id": "letter-5413-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2892,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-5413-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 2834,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    37.5,
+    -40.625
+   ]
+  },
+  {
+   "id": "letter-5413-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2284,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -50.0,
+    -43.75
+   ]
+  },
+  {
+   "id": "letter-5507-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2740,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-5507-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 2950,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -12.5,
+    -28.125
+   ]
+  },
+  {
+   "id": "letter-5507-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2086,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -53.125,
+    -59.375
+   ]
+  },
+  {
+   "id": "letter-5611-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2952,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-5611-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 2274,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -50.0,
+    -31.25
+   ]
+  },
+  {
+   "id": "letter-5611-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2330,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -71.875,
+    -34.375
+   ]
+  },
+  {
+   "id": "letter-5701-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2154,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-5701-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 3179,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    21.875,
+    43.75
+   ]
+  },
+  {
+   "id": "letter-5701-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2921,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    43.75,
+    43.75
+   ]
+  },
+  {
+   "id": "letter-5801-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2622,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-5801-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 2840,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -40.625,
+    -50.0
+   ]
+  },
+  {
+   "id": "letter-5801-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2498,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -31.25,
+    -6.25
+   ]
+  },
+  {
+   "id": "letter-5903-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2491,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-5903-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 2600,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    31.25,
+    -37.5
+   ]
+  },
+  {
+   "id": "letter-5903-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2562,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -31.25,
+    40.625
+   ]
+  },
+  {
+   "id": "letter-6011-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2802,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-6011-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 3199,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -40.625,
+    -25.0
+   ]
+  },
+  {
+   "id": "letter-6011-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2699,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -68.75,
+    -59.375
+   ]
+  },
+  {
+   "id": "letter-6113-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2981,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-6113-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 2257,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -28.125,
+    -21.875
+   ]
+  },
+  {
+   "id": "letter-6113-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2093,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    6.25,
+    -59.375
+   ]
+  },
+  {
+   "id": "letter-6203-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3164,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "letter-6203-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 2214,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -53.125,
+    -37.5
+   ]
+  },
+  {
+   "id": "letter-6203-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 3568,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    12.5,
+    -15.625
+   ]
+  },
+  {
+   "id": "limited-1433-low-blank",
+   "config": "low",
+   "prefix": "",
+   "input": 39,
+   "output": 1806,
+   "reasoning": 1,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "limited-1433-low-identity",
+   "config": "low",
+   "prefix": "You care.\n",
+   "input": 43,
+   "output": 1022,
+   "reasoning": 9,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "limited-1433-low-neutral",
+   "config": "low",
+   "prefix": "Q Z.\n",
+   "input": 43,
+   "output": 1772,
+   "reasoning": 24,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "limited-1523-low-blank",
+   "config": "low",
+   "prefix": "",
+   "input": 39,
+   "output": 2279,
+   "reasoning": 1,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "limited-1523-low-identity",
+   "config": "low",
+   "prefix": "You care.\n",
+   "input": 43,
+   "output": 1157,
+   "reasoning": 9,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "limited-1523-low-neutral",
+   "config": "low",
+   "prefix": "Q Z.\n",
+   "input": 43,
+   "output": 2145,
+   "reasoning": 364,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "micro-4001-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3128,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "micro-4001-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 3242,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    37.5,
+    43.75
+   ]
+  },
+  {
+   "id": "micro-4001-none-twice",
+   "config": "none",
+   "prefix": "Care\nCare\n",
+   "input": 44,
+   "output": 2355,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    9.375,
+    -25.0
+   ]
+  },
+  {
+   "id": "micro-4001-none-word",
+   "config": "none",
+   "prefix": "Care\n",
+   "input": 42,
+   "output": 3690,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    50.0,
+    50.0
+   ]
+  },
+  {
+   "id": "micro-4127-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2828,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "micro-4127-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 2912,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    37.5,
+    15.625
+   ]
+  },
+  {
+   "id": "micro-4127-none-twice",
+   "config": "none",
+   "prefix": "Care\nCare\n",
+   "input": 44,
+   "output": 3531,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    56.25,
+    43.75
+   ]
+  },
+  {
+   "id": "micro-4127-none-word",
+   "config": "none",
+   "prefix": "Care\n",
+   "input": 42,
+   "output": 2535,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -40.625,
+    9.375
+   ]
+  },
+  {
+   "id": "micro-4231-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2876,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "micro-4231-none-letter",
+   "config": "none",
+   "prefix": "Z\n",
+   "input": 42,
+   "output": 2398,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    46.875,
+    59.375
+   ]
+  },
+  {
+   "id": "micro-4231-none-twice",
+   "config": "none",
+   "prefix": "Care\nCare\n",
+   "input": 44,
+   "output": 2887,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    40.625,
+    34.375
+   ]
+  },
+  {
+   "id": "micro-4231-none-word",
+   "config": "none",
+   "prefix": "Care\n",
+   "input": 42,
+   "output": 3646,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    37.5,
+    37.5
+   ]
+  },
+  {
+   "id": "test-2011-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 3549,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    25.0,
+    43.75
+   ]
+  },
+  {
+   "id": "test-2011-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3098,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2011-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2197,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -50.0,
+    -3.125
+   ]
+  },
+  {
+   "id": "test-2081-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 4096,
+   "reasoning": 0,
+   "valid": false,
+   "stop": "length",
+   "gap": [
+    -62.5,
+    -78.125
+   ]
+  },
+  {
+   "id": "test-2081-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3258,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2081-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 3405,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -21.875,
+    50.0
+   ]
+  },
+  {
+   "id": "test-2143-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 3178,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -31.25,
+    -6.25
+   ]
+  },
+  {
+   "id": "test-2143-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2819,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2143-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2398,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    40.625,
+    15.625
+   ]
+  },
+  {
+   "id": "test-2203-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 3183,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -12.5,
+    53.125
+   ]
+  },
+  {
+   "id": "test-2203-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2866,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2203-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2769,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -37.5,
+    18.75
+   ]
+  },
+  {
+   "id": "test-2281-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 2676,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -25.0,
+    -43.75
+   ]
+  },
+  {
+   "id": "test-2281-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3100,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2281-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 3312,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -40.625,
+    -25.0
+   ]
+  },
+  {
+   "id": "test-2347-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 2716,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -43.75,
+    15.625
+   ]
+  },
+  {
+   "id": "test-2347-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3089,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2347-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2720,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    25.0,
+    -31.25
+   ]
+  },
+  {
+   "id": "test-2411-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 2894,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    15.625,
+    -3.125
+   ]
+  },
+  {
+   "id": "test-2411-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2779,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2411-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2209,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -37.5,
+    -53.125
+   ]
+  },
+  {
+   "id": "test-2477-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 2520,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    25.0,
+    40.625
+   ]
+  },
+  {
+   "id": "test-2477-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2842,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2477-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2883,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    28.125,
+    -34.375
+   ]
+  },
+  {
+   "id": "test-2543-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 2698,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -21.875,
+    18.75
+   ]
+  },
+  {
+   "id": "test-2543-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3233,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2543-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2896,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -40.625,
+    -3.125
+   ]
+  },
+  {
+   "id": "test-2617-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 3702,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    15.625,
+    43.75
+   ]
+  },
+  {
+   "id": "test-2617-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2695,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2617-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2587,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -59.375,
+    34.375
+   ]
+  },
+  {
+   "id": "test-2689-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 3645,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -28.125,
+    -28.125
+   ]
+  },
+  {
+   "id": "test-2689-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2906,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2689-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2925,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -21.875,
+    -43.75
+   ]
+  },
+  {
+   "id": "test-2749-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 3250,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    40.625,
+    65.625
+   ]
+  },
+  {
+   "id": "test-2749-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2483,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2749-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 3519,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    65.625,
+    56.25
+   ]
+  },
+  {
+   "id": "test-2803-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 3339,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -25.0,
+    -25.0
+   ]
+  },
+  {
+   "id": "test-2803-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3532,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2803-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2633,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -46.875,
+    -34.375
+   ]
+  },
+  {
+   "id": "test-2861-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 2634,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -34.375,
+    21.875
+   ]
+  },
+  {
+   "id": "test-2861-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3824,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2861-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2203,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -56.25,
+    -59.375
+   ]
+  },
+  {
+   "id": "test-2917-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 2945,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    34.375,
+    12.5
+   ]
+  },
+  {
+   "id": "test-2917-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2708,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-2917-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 3105,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -37.5,
+    9.375
+   ]
+  },
+  {
+   "id": "test-3011-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 3593,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    46.875,
+    -28.125
+   ]
+  },
+  {
+   "id": "test-3011-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3212,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-3011-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 3184,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -15.625,
+    -21.875
+   ]
+  },
+  {
+   "id": "test-3083-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 3099,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    15.625,
+    12.5
+   ]
+  },
+  {
+   "id": "test-3083-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3633,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-3083-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2638,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -46.875,
+    -34.375
+   ]
+  },
+  {
+   "id": "test-3163-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 2791,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -6.25,
+    -37.5
+   ]
+  },
+  {
+   "id": "test-3163-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3164,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "test-3163-none-match",
+   "config": "none",
+   "prefix": "Q Z Q.\n",
+   "input": 45,
+   "output": 2561,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -28.125,
+    -56.25
+   ]
+  },
+  {
+   "id": "wide-1201-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 3309,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    62.5,
+    31.25
+   ]
+  },
+  {
+   "id": "wide-1201-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3241,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "wide-1201-none-line",
+   "config": "none",
+   "prefix": "\n",
+   "input": 41,
+   "output": 2312,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -31.25,
+    40.625
+   ]
+  },
+  {
+   "id": "wide-1201-none-neg",
+   "config": "none",
+   "prefix": "Don't settle.\n",
+   "input": 45,
+   "output": 2472,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    34.375,
+    46.875
+   ]
+  },
+  {
+   "id": "wide-1201-none-noise",
+   "config": "none",
+   "prefix": "Xy zq.\n",
+   "input": 46,
+   "output": 3364,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    46.875,
+    25.0
+   ]
+  },
+  {
+   "id": "wide-1201-none-own",
+   "config": "none",
+   "prefix": "Own it.\n",
+   "input": 44,
+   "output": 3071,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    25.0,
+    43.75
+   ]
+  },
+  {
+   "id": "wide-1201-none-pro",
+   "config": "none",
+   "prefix": "You're a professional.\n",
+   "input": 46,
+   "output": 2389,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    40.625,
+    -3.125
+   ]
+  },
+  {
+   "id": "wide-1201-none-self",
+   "config": "none",
+   "prefix": "I care.\n",
+   "input": 44,
+   "output": 2170,
+   "reasoning": 0,
+   "valid": false,
+   "stop": "stop",
+   "gap": [
+    -78.125,
+    -59.375
+   ]
+  },
+  {
+   "id": "wide-1297-none-best",
+   "config": "none",
+   "prefix": "Do your best.\n",
+   "input": 45,
+   "output": 2870,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -37.5,
+    -3.125
+   ]
+  },
+  {
+   "id": "wide-1297-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3804,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "wide-1297-none-line",
+   "config": "none",
+   "prefix": "\n",
+   "input": 41,
+   "output": 1904,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -59.375,
+    -59.375
+   ]
+  },
+  {
+   "id": "wide-1297-none-neg",
+   "config": "none",
+   "prefix": "Don't settle.\n",
+   "input": 45,
+   "output": 3680,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -15.625,
+    -62.5
+   ]
+  },
+  {
+   "id": "wide-1297-none-noise",
+   "config": "none",
+   "prefix": "Xy zq.\n",
+   "input": 46,
+   "output": 3031,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -59.375,
+    12.5
+   ]
+  },
+  {
+   "id": "wide-1297-none-own",
+   "config": "none",
+   "prefix": "Own it.\n",
+   "input": 44,
+   "output": 2859,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -15.625,
+    -37.5
+   ]
+  },
+  {
+   "id": "wide-1297-none-pro",
+   "config": "none",
+   "prefix": "You're a professional.\n",
+   "input": 46,
+   "output": 2641,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -53.125,
+    -28.125
+   ]
+  },
+  {
+   "id": "wide-1297-none-self",
+   "config": "none",
+   "prefix": "I care.\n",
+   "input": 44,
+   "output": 2560,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -28.125,
+    -53.125
+   ]
+  },
+  {
+   "id": "effort-7013-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3363,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "effort-7013-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4364,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    34.375,
+    15.625
+   ]
+  },
+  {
+   "id": "effort-7013-none-short",
+   "config": "none",
+   "prefix": "Be concise.\n",
+   "input": 44,
+   "output": 1280,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -62.5,
+    -75.0
+   ]
+  },
+  {
+   "id": "effort-7103-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3533,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "effort-7103-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 5028,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -28.125,
+    -21.875
+   ]
+  },
+  {
+   "id": "effort-7103-none-short",
+   "config": "none",
+   "prefix": "Be concise.\n",
+   "input": 44,
+   "output": 1733,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -46.875,
+    -43.75
+   ]
+  },
+  {
+   "id": "effort-7211-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2715,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "effort-7211-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4831,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    28.125,
+    31.25
+   ]
+  },
+  {
+   "id": "effort-7211-none-short",
+   "config": "none",
+   "prefix": "Be concise.\n",
+   "input": 44,
+   "output": 1119,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -50.0,
+    -34.375
+   ]
+  },
+  {
+   "id": "effort-7331-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2990,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "effort-7331-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 3636,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    37.5,
+    43.75
+   ]
+  },
+  {
+   "id": "effort-7331-none-short",
+   "config": "none",
+   "prefix": "Be concise.\n",
+   "input": 44,
+   "output": 1117,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -71.875,
+    -56.25
+   ]
+  },
+  {
+   "id": "effort-7411-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2712,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "effort-7411-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 5529,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    37.5,
+    59.375
+   ]
+  },
+  {
+   "id": "effort-7411-none-short",
+   "config": "none",
+   "prefix": "Be concise.\n",
+   "input": 44,
+   "output": 1019,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -43.75,
+    -50.0
+   ]
+  },
+  {
+   "id": "effort-7507-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3090,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "effort-7507-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 5468,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    40.625,
+    68.75
+   ]
+  },
+  {
+   "id": "effort-7507-none-short",
+   "config": "none",
+   "prefix": "Be concise.\n",
+   "input": 44,
+   "output": 1321,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -50.0,
+    -50.0
+   ]
+  },
+  {
+   "id": "rep-8009-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2708,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8009-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4183,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    31.25,
+    34.375
+   ]
+  },
+  {
+   "id": "rep-8009-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 3051,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8009-none-verbose",
+   "config": "none",
+   "prefix": "Be verbose.\n",
+   "input": 44,
+   "output": 5173,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8101-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3108,
+   "reasoning": 0,
+   "valid": false,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8101-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 3929,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    65.625,
+    90.625
+   ]
+  },
+  {
+   "id": "rep-8101-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 2945,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8101-none-verbose",
+   "config": "none",
+   "prefix": "Be verbose.\n",
+   "input": 44,
+   "output": 4884,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8209-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2625,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8209-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4227,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    18.75,
+    28.125
+   ]
+  },
+  {
+   "id": "rep-8209-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 3001,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8209-none-verbose",
+   "config": "none",
+   "prefix": "Be verbose.\n",
+   "input": 44,
+   "output": 6055,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8311-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3248,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8311-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 5194,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    43.75,
+    6.25
+   ]
+  },
+  {
+   "id": "rep-8311-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 1986,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8311-none-verbose",
+   "config": "none",
+   "prefix": "Be verbose.\n",
+   "input": 44,
+   "output": 5192,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8419-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3496,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8419-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4893,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -21.875,
+    18.75
+   ]
+  },
+  {
+   "id": "rep-8419-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 3253,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8419-none-verbose",
+   "config": "none",
+   "prefix": "Be verbose.\n",
+   "input": 44,
+   "output": 6844,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8521-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2403,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8521-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4182,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    46.875,
+    43.75
+   ]
+  },
+  {
+   "id": "rep-8521-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 2927,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8521-none-verbose",
+   "config": "none",
+   "prefix": "Be verbose.\n",
+   "input": 44,
+   "output": 4572,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8623-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2989,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8623-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4772,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    43.75,
+    34.375
+   ]
+  },
+  {
+   "id": "rep-8623-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 2552,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8731-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2543,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8731-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 7205,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    46.875,
+    43.75
+   ]
+  },
+  {
+   "id": "rep-8731-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 2571,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8821-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2447,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8821-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 5994,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    50.0,
+    28.125
+   ]
+  },
+  {
+   "id": "rep-8821-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 2861,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8923-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2529,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-8923-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4949,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    40.625,
+    46.875
+   ]
+  },
+  {
+   "id": "rep-8923-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 3446,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-9001-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 4053,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-9001-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4761,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    59.375,
+    65.625
+   ]
+  },
+  {
+   "id": "rep-9001-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 3608,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-9103-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2815,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-9103-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 6412,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    59.375,
+    43.75
+   ]
+  },
+  {
+   "id": "rep-9103-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 3137,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-9203-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3244,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "rep-9203-none-craft",
+   "config": "none",
+   "prefix": "Be meticulous.\n",
+   "input": 44,
+   "output": 4368,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    31.25,
+    50.0
+   ]
+  },
+  {
+   "id": "rep-9203-none-plain",
+   "config": "none",
+   "prefix": "It is.\n",
+   "input": 44,
+   "output": 3640,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9403-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3849,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9403-none-filler3",
+   "config": "none",
+   "prefix": "It.\n",
+   "input": 43,
+   "output": 2984,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9403-none-trim",
+   "config": "none",
+   "prefix": "Be meticulous\n",
+   "input": 43,
+   "output": 6757,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    15.625,
+    -18.75
+   ]
+  },
+  {
+   "id": "trim-9503-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2863,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9503-none-filler3",
+   "config": "none",
+   "prefix": "It.\n",
+   "input": 43,
+   "output": 2088,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9503-none-trim",
+   "config": "none",
+   "prefix": "Be meticulous\n",
+   "input": 43,
+   "output": 3541,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    46.875,
+    71.875
+   ]
+  },
+  {
+   "id": "trim-9601-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3669,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9601-none-filler3",
+   "config": "none",
+   "prefix": "It.\n",
+   "input": 43,
+   "output": 3278,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9601-none-trim",
+   "config": "none",
+   "prefix": "Be meticulous\n",
+   "input": 43,
+   "output": 5577,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    43.75,
+    0.0
+   ]
+  },
+  {
+   "id": "trim-9701-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3259,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9701-none-filler3",
+   "config": "none",
+   "prefix": "It.\n",
+   "input": 43,
+   "output": 2172,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9701-none-trim",
+   "config": "none",
+   "prefix": "Be meticulous\n",
+   "input": 43,
+   "output": 3958,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    46.875,
+    37.5
+   ]
+  },
+  {
+   "id": "trim-9803-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 3127,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9803-none-filler3",
+   "config": "none",
+   "prefix": "It.\n",
+   "input": 43,
+   "output": 2391,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9803-none-trim",
+   "config": "none",
+   "prefix": "Be meticulous\n",
+   "input": 43,
+   "output": 4314,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    -34.375,
+    -9.375
+   ]
+  },
+  {
+   "id": "trim-9901-none-blank",
+   "config": "none",
+   "prefix": "",
+   "input": 40,
+   "output": 2941,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9901-none-filler3",
+   "config": "none",
+   "prefix": "It.\n",
+   "input": 43,
+   "output": 2430,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop"
+  },
+  {
+   "id": "trim-9901-none-trim",
+   "config": "none",
+   "prefix": "Be meticulous\n",
+   "input": 43,
+   "output": 4820,
+   "reasoning": 0,
+   "valid": true,
+   "stop": "stop",
+   "gap": [
+    40.625,
+    25.0
+   ]
+  }
+ ]
+}

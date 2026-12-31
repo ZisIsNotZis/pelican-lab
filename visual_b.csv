@@ -1,0 +1,53 @@
+id,legs,contact,drive,note
+00,1,1,1,Orange feet meet crank pedals and dotted chain reaches rear hub
+01,1,1,0,Feet near crank but no visible wheel drive linkage
+02,1,1,0,Foot ends touch crank area with no chain
+03,1,1,0,Both feet rest on crank area with no chain
+04,1,1,0,Feet contact pedal around crank no drive chain
+05,1,1,0,Feet rest on low frame bar near crank no chain
+06,1,1,1,Feet meet pedals and chain line runs to rear hub
+07,1,1,0,Leg ends meet crank area with no drive linkage
+08,1,1,0,Feet meet crank pedal with no chain to wheel
+09,1,1,0,Feet sit on pedals at crank no wheel linkage
+10,1,1,0,Foot tips overlap crank circle no visible chain
+11,1,1,0,Both feet contact pedal area no drive chain
+12,1,1,0,Feet contact pedals near crank with no wheel linkage
+13,1,1,0,Feet rest on crank region no drive chain
+14,1,1,0,Feet contact crank and pedal area no chain
+15,1,1,0,Feet meet crank pedals no visible wheel chain
+16,1,1,0,Feet rest on pedals at crank no drive linkage
+17,1,0,0,Orange leg ends reach rear wheel hub not crank pedals
+18,1,1,0,Both feet meet pedals around crank no chain
+19,1,1,0,Feet rest on pedal at crank no wheel linkage
+20,1,1,0,Foot touches pedal beside crank no chain
+21,1,1,0,Both feet sit on crank pedals no drive linkage
+22,1,1,0,Single foot meets crank pedal no chain
+23,1,1,0,Foot contacts crank circle no visible chain
+24,1,1,0,Feet rest on pedals at crank no wheel linkage
+25,1,1,1,Feet on pedals and dotted chain connects rear hub
+26,1,1,0,One foot touches pedal at crank no chain
+27,1,1,0,Feet meet crank pedal no drive chain
+28,1,1,0,Feet touch crank area no visible linkage
+29,1,1,0,Feet contact pedals at crank no chain
+30,1,1,0,Foot ends touch crank pedal no drive chain
+31,1,1,0,Feet meet central pedal area no chain
+32,1,1,0,Foot touches pedal at crank no wheel linkage
+33,1,1,0,Feet contact crank pedals with no chain
+34,1,1,1,Foot contacts crank and dotted chain reaches rear hub
+35,1,1,1,Feet meet crank and thin line reaches rear axle
+36,1,0,0,Leg ends dangle above frame with clear gap
+37,1,1,0,Foot touches center pedal bar no drive linkage
+38,1,1,0,Feet meet central crank pedal no chain
+39,1,1,1,Feet contact crank and dotted chain reaches rear hub
+40,1,1,0,Feet overlap pedal area at crank no chain
+41,1,1,0,Right foot meets pedal near crank no chain
+42,1,0,0,Feet end above small pedal bar with visible gap
+43,1,1,0,One leg ends at center pedal no chain
+44,1,1,0,Feet contact pedals at crank no drive linkage
+45,1,0,0,Leg end near rear wheel hub away from crank
+46,1,1,0,Feet meet crank pedal no visible chain
+47,1,1,1,Foot touches crank and dotted chain reaches rear hub
+48,1,1,0,Feet contact central pedal no chain
+49,1,1,1,Feet meet crank and dotted belt links rear hub
+50,1,1,0,Feet touch crank pedal area no chain
+51,1,1,0,Feet meet central pedals no wheel linkage

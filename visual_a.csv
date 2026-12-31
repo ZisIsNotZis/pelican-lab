@@ -1,0 +1,53 @@
+id,legs,contact,drive,note
+00,1,1,1,Feet meet crank and dotted drive line links wheel
+01,1,?,0,Legs visible but pedal contact is unclear
+02,1,1,0,Feet sit against central crank area
+03,1,1,0,Orange feet rest on crank pedals
+04,1,1,0,Foot meets the crank pedal
+05,1,1,0,Feet meet central crank area
+06,1,1,1,Feet meet crank and chain links rear hub
+07,1,1,0,Foot reaches central crank area
+08,1,1,0,Feet meet crank hub
+09,1,1,0,Feet rest on orange crank pedals
+10,1,1,0,Foot overlaps the crank circle
+11,1,1,0,Feet meet crank hub
+12,1,1,0,Foot rests on a crank pedal
+13,1,0,0,Feet end clear of the crank
+14,1,0,0,Feet remain apart from crank circle
+15,1,1,0,Foot touches crank hub
+16,1,1,0,Foot rests on pedal beside crank
+17,1,1,0,Foot meets small crank pedal
+18,1,1,0,Foot rests on crank pedal
+19,1,0,0,Feet end above frame junction
+20,1,1,0,Foot touches visible crank pedal
+21,1,1,0,Feet rest at central crank
+22,1,?,0,Foot endpoint near crank with unclear contact
+23,1,1,0,Foot overlaps crank circle
+24,1,0,0,Feet are separated from crank circle
+25,1,0,1,Feet miss crank while dotted chain links hub
+26,1,1,0,Foot overlaps crank hub
+27,1,1,0,Foot reaches pedal at crank
+28,1,1,0,Feet meet crank hub
+29,1,0,0,Feet miss crank hub
+30,1,1,0,Feet touch central crank mechanism
+31,1,1,0,Foot reaches crank pedal
+32,1,0,0,Feet stop short of crank
+33,1,0,1,Feet miss crank but dotted chain links hub
+34,1,1,1,Foot reaches crank and dotted chain links hub
+35,1,0,0,Feet remain apart from crank
+36,1,1,0,Foot meets small crank pedal
+37,1,0,0,Feet remain above crank pedal
+38,1,1,0,Foot crosses crank arm
+39,1,0,1,Feet miss crank while dotted chain links hub
+40,1,0,0,Feet stop short of crank pedal
+41,1,0,0,Feet miss crank circle
+42,1,0,0,Feet end above crank pedal
+43,1,0,0,Feet stop short of crank hub
+44,1,1,0,Foot rests on small crank pedal
+45,1,0,0,Feet are far from crank mechanism
+46,1,1,0,Feet overlap crank hub
+47,1,1,1,Foot reaches crank and dotted chain links hub
+48,1,1,1,Foot touches crank and chain links hub
+49,1,1,1,Foot meets crank and dotted chain links hub
+50,1,0,0,Feet miss crank circle
+51,1,1,0,Foot touches crank circle
