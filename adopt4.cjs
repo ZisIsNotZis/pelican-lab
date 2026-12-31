@@ -1,0 +1,32 @@
+delete process.env.DISPLAY;
+delete process.env.WAYLAND_DISPLAY;
+const {chromium}=require('playwright-core'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const shell=fs.realpathSync(process.env.CHROMIUM_PATH);
+assert.equal(path.basename(shell),'chrome-headless-shell');
+const dir=fs.mkdtempSync('/tmp/pelican4-adoption-');
+(async()=>{
+const ctx=await chromium.launchPersistentContext(dir,{headless:true,executablePath:shell,args:['--headless','--disable-background-networking'],env:{...process.env}});
+try{
+for(const width of [1280,390]){
+ const p=await ctx.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.setViewportSize({width,height:900});p.setDefaultTimeout(5000);
+ await p.goto(require('node:url').pathToFileURL(path.resolve(process.argv[2])).href);
+ assert.equal(await p.locator('#sample option').count(),30);
+ assert.equal(await p.locator('#examples .answer').count(),4);
+ assert.equal(await p.locator('#sample').inputValue(),'overlap');
+ const prev=await p.locator('#totals').innerText();
+ await p.selectOption('#metric','score');assert.notEqual(prev,await p.locator('#totals').innerText());
+ await p.selectOption('#domain','sql');await p.selectOption('#sample','session_gaps');assert.match(await p.locator('#task-text').innerText(),/30 minutes/);
+ await p.selectOption('#domain','all');await p.selectOption('#split','none');assert.equal(await p.locator('#sample option').count(),2);
+ await p.selectOption('#split','probe');assert.equal(await p.locator('#sample option').count(),10);
+ await p.selectOption('#split','pilot');assert.equal(await p.locator('#sample option').count(),10);
+ assert.equal(await p.locator('#pictures img').count(),17);
+ assert.ok(await p.locator('#pictures img').evaluateAll(els=>els.every(x=>x.naturalWidth>0)));
+ console.log('viewport',width,'document',await p.evaluate(()=>document.documentElement.scrollWidth),'errors',errors);
+ assert.equal(errors.length,0);
+ await p.locator('a[href="third.html"]').first().click();
+ await p.selectOption('#limit','8192');assert.match(await p.locator('#total').innerText(),/^80 /);
+ await p.close();
+}
+}finally{await ctx.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
