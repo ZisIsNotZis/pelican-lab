@@ -11,6 +11,20 @@ for(const width of [1280,390]){
  const p=await ctx.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
  await p.setViewportSize({width,height:900});p.setDefaultTimeout(5000);
  await p.goto(require('node:url').pathToFileURL(path.resolve(process.argv[2])).href);
+ if(await p.locator('#verdict').count()){
+  assert.equal(await p.locator('#sample option').count(),18);
+  assert.equal(await p.locator('#summary article').count(),4);
+  for(const domain of ['records','rules','plans']){
+   await p.selectOption('#domain',domain);
+   assert.equal(await p.locator('#sample option').count(),6);
+   for(const id of await p.locator('#sample option').evaluateAll(nodes=>nodes.map(n=>n.value))){
+    await p.selectOption('#sample',id);
+    assert.equal(await p.locator('#detail .answer').count(),4);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
+   }
+  }
+  await p.locator('a[href="transfer.html"]').click();
+ }
  assert.equal(await p.locator('#sample option').count(),30);
  assert.equal(await p.locator('#examples .answer').count(),4);
  assert.equal(await p.locator('#sample').inputValue(),'overlap');
