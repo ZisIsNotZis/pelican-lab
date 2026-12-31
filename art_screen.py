@@ -10,19 +10,18 @@ P.update(plain='It is.\n', thorough='Be thorough.\n', statement='You are meticul
 keys = 'blank plain neutral craft thorough statement declarative'
 lengths = [0,4,4,4,4,5,5]
 
-def prepare():
+def prepare(root=Path('art10'), arms=keys, sizes=lengths):
     backend()
-    root = Path('art10')
     root.mkdir(exist_ok=True)
     for name in ('render.py','rubric.txt','compare.txt'):
-        src = Path('mechanism')/name
+        src = Path(name)
         dst = root/name
         if dst.exists():
             assert dst.read_bytes() == src.read_bytes()
         else:
             shutil.copyfile(src,dst)
     templates = {}
-    for k,n in zip(keys.split(),lengths,strict=True):
+    for k,n in zip(arms.split(),sizes,strict=True):
         messages = [dict(role='system',content='Return only SVG.'),dict(role='user',content=P[k]+TASK)]
         prompt = requests.post(HOST+'/apply-template',json=dict(model='default',messages=messages,
                                reasoning_effort='none'),timeout=20).json()['prompt']
