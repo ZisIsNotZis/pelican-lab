@@ -1,0 +1,2108 @@
+{
+ "shifts/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A repeating seven-day roster has one of A, B, C on duty each day. All three must appear, A exactly three times. B cannot work day 3. No one can work consecutive days, including day 7 followed by day 1. How many rosters are there, counting different assignments to numbered days separately?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "36"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 244746996
+  },
+  "usage": {
+   "prompt_tokens": 99,
+   "completion_tokens": 3075,
+   "total_tokens": 3174,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 26.43,
+  "timings": {
+   "prompt_ms": 159.3,
+   "predicted_ms": 18088.3
+  },
+  "wrap": "budget"
+ },
+ "shifts/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA repeating seven-day roster has one of A, B, C on duty each day. All three must appear, A exactly three times. B cannot work day 3. No one can work consecutive days, including day 7 followed by day 1. How many rosters are there, counting different assignments to numbered days separately?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**40**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 244746996
+  },
+  "usage": {
+   "prompt_tokens": 125,
+   "completion_tokens": 2213,
+   "total_tokens": 2338,
+   "completion_tokens_details": {
+    "reasoning_tokens": 2208
+   }
+  },
+  "seconds": 19.74,
+  "timings": {
+   "prompt_ms": 165.7,
+   "predicted_ms": 14565.9
+  },
+  "wrap": null
+ },
+ "shifts/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA repeating seven-day roster has one of A, B, C on duty each day. All three must appear, A exactly three times. B cannot work day 3. No one can work consecutive days, including day 7 followed by day 1. How many rosters are there, counting different assignments to numbered days separately?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "33"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 244746996
+  },
+  "usage": {
+   "prompt_tokens": 125,
+   "completion_tokens": 3075,
+   "total_tokens": 3200,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 27.45,
+  "timings": {
+   "prompt_ms": 169.1,
+   "predicted_ms": 18295.2
+  },
+  "wrap": "budget"
+ },
+ "shifts/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A repeating seven-day roster has one of A, B, C on duty each day. All three must appear, A exactly three times. B cannot work day 3. No one can work consecutive days, including day 7 followed by day 1. How many rosters are there, counting different assignments to numbered days separately?\nDraft answer: 40\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "40"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 244746996
+  },
+  "usage": {
+   "prompt_tokens": 106,
+   "completion_tokens": 1389,
+   "total_tokens": 1495,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1386
+   }
+  },
+  "seconds": 12.0,
+  "timings": {
+   "prompt_ms": 163.3,
+   "predicted_ms": 7866.0
+  },
+  "wrap": null
+ },
+ "shifts/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA repeating seven-day roster has one of A, B, C on duty each day. All three must appear, A exactly three times. B cannot work day 3. No one can work consecutive days, including day 7 followed by day 1. How many rosters are there, counting different assignments to numbered days separately?\nDraft answer: 40\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "26"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 244746996
+  },
+  "usage": {
+   "prompt_tokens": 132,
+   "completion_tokens": 3075,
+   "total_tokens": 3207,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 23.32,
+  "timings": {
+   "prompt_ms": 150.2,
+   "predicted_ms": 14224.5
+  },
+  "wrap": "budget"
+ },
+ "shifts/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA repeating seven-day roster has one of A, B, C on duty each day. All three must appear, A exactly three times. B cannot work day 3. No one can work consecutive days, including day 7 followed by day 1. How many rosters are there, counting different assignments to numbered days separately?\nDraft answer: 40\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "52"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 244746996
+  },
+  "usage": {
+   "prompt_tokens": 132,
+   "completion_tokens": 3075,
+   "total_tokens": 3207,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 27.78,
+  "timings": {
+   "prompt_ms": 161.1,
+   "predicted_ms": 16976.3
+  },
+  "wrap": "budget"
+ },
+ "shifts/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A repeating seven-day roster has one of A, B, C on duty each day. All three must appear, A exactly three times. B cannot work day 3. No one can work consecutive days, including day 7 followed by day 1. How many rosters are there, counting different assignments to numbered days separately?\nDraft answer: 51\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "88"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 244746996
+  },
+  "usage": {
+   "prompt_tokens": 106,
+   "completion_tokens": 3075,
+   "total_tokens": 3181,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 25.98,
+  "timings": {
+   "prompt_ms": 150.2,
+   "predicted_ms": 21007.5
+  },
+  "wrap": "budget"
+ },
+ "shifts/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA repeating seven-day roster has one of A, B, C on duty each day. All three must appear, A exactly three times. B cannot work day 3. No one can work consecutive days, including day 7 followed by day 1. How many rosters are there, counting different assignments to numbered days separately?\nDraft answer: 51\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "94"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 244746996
+  },
+  "usage": {
+   "prompt_tokens": 132,
+   "completion_tokens": 3075,
+   "total_tokens": 3207,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 31.24,
+  "timings": {
+   "prompt_ms": 214.0,
+   "predicted_ms": 20379.5
+  },
+  "wrap": "budget"
+ },
+ "shifts/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA repeating seven-day roster has one of A, B, C on duty each day. All three must appear, A exactly three times. B cannot work day 3. No one can work consecutive days, including day 7 followed by day 1. How many rosters are there, counting different assignments to numbered days separately?\nDraft answer: 51\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "40"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 244746996
+  },
+  "usage": {
+   "prompt_tokens": 132,
+   "completion_tokens": 3075,
+   "total_tokens": 3207,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 26.99,
+  "timings": {
+   "prompt_ms": 179.6,
+   "predicted_ms": 17172.1
+  },
+  "wrap": "budget"
+ },
+ "routes/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "On a square grid, take unit steps east or north from (0,0) to (7,5). Visit (3,2) and avoid both (1,2) and (5,4). How many different paths are allowed?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**119**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 208266855
+  },
+  "usage": {
+   "prompt_tokens": 82,
+   "completion_tokens": 690,
+   "total_tokens": 772,
+   "completion_tokens_details": {
+    "reasoning_tokens": 684
+   }
+  },
+  "seconds": 7.36,
+  "timings": {
+   "prompt_ms": 180.5,
+   "predicted_ms": 2787.9
+  },
+  "wrap": null
+ },
+ "routes/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nOn a square grid, take unit steps east or north from (0,0) to (7,5). Visit (3,2) and avoid both (1,2) and (5,4). How many different paths are allowed?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "119"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 208266855
+  },
+  "usage": {
+   "prompt_tokens": 108,
+   "completion_tokens": 454,
+   "total_tokens": 562,
+   "completion_tokens_details": {
+    "reasoning_tokens": 450
+   }
+  },
+  "seconds": 4.26,
+  "timings": {
+   "prompt_ms": 169.6,
+   "predicted_ms": 1766.8
+  },
+  "wrap": null
+ },
+ "routes/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nOn a square grid, take unit steps east or north from (0,0) to (7,5). Visit (3,2) and avoid both (1,2) and (5,4). How many different paths are allowed?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "119"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 208266855
+  },
+  "usage": {
+   "prompt_tokens": 108,
+   "completion_tokens": 1533,
+   "total_tokens": 1641,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1529
+   }
+  },
+  "seconds": 8.42,
+  "timings": {
+   "prompt_ms": 140.4,
+   "predicted_ms": 4218.4
+  },
+  "wrap": null
+ },
+ "routes/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "On a square grid, take unit steps east or north from (0,0) to (7,5). Visit (3,2) and avoid both (1,2) and (5,4). How many different paths are allowed?\nDraft answer: 119\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "119"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 208266855
+  },
+  "usage": {
+   "prompt_tokens": 90,
+   "completion_tokens": 415,
+   "total_tokens": 505,
+   "completion_tokens_details": {
+    "reasoning_tokens": 411
+   }
+  },
+  "seconds": 2.65,
+  "timings": {
+   "prompt_ms": 148.9,
+   "predicted_ms": 1598.8
+  },
+  "wrap": null
+ },
+ "routes/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nOn a square grid, take unit steps east or north from (0,0) to (7,5). Visit (3,2) and avoid both (1,2) and (5,4). How many different paths are allowed?\nDraft answer: 119\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "119"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 208266855
+  },
+  "usage": {
+   "prompt_tokens": 116,
+   "completion_tokens": 395,
+   "total_tokens": 511,
+   "completion_tokens_details": {
+    "reasoning_tokens": 391
+   }
+  },
+  "seconds": 9.54,
+  "timings": {
+   "prompt_ms": 168.3,
+   "predicted_ms": 1052.1
+  },
+  "wrap": null
+ },
+ "routes/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nOn a square grid, take unit steps east or north from (0,0) to (7,5). Visit (3,2) and avoid both (1,2) and (5,4). How many different paths are allowed?\nDraft answer: 119\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**119**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 208266855
+  },
+  "usage": {
+   "prompt_tokens": 116,
+   "completion_tokens": 796,
+   "total_tokens": 912,
+   "completion_tokens_details": {
+    "reasoning_tokens": 790
+   }
+  },
+  "seconds": 5.99,
+  "timings": {
+   "prompt_ms": 205.0,
+   "predicted_ms": 2574.3
+  },
+  "wrap": null
+ },
+ "routes/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "On a square grid, take unit steps east or north from (0,0) to (7,5). Visit (3,2) and avoid both (1,2) and (5,4). How many different paths are allowed?\nDraft answer: 170\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**119**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 208266855
+  },
+  "usage": {
+   "prompt_tokens": 90,
+   "completion_tokens": 722,
+   "total_tokens": 812,
+   "completion_tokens_details": {
+    "reasoning_tokens": 716
+   }
+  },
+  "seconds": 6.45,
+  "timings": {
+   "prompt_ms": 158.0,
+   "predicted_ms": 2940.0
+  },
+  "wrap": null
+ },
+ "routes/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nOn a square grid, take unit steps east or north from (0,0) to (7,5). Visit (3,2) and avoid both (1,2) and (5,4). How many different paths are allowed?\nDraft answer: 170\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "119"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 208266855
+  },
+  "usage": {
+   "prompt_tokens": 116,
+   "completion_tokens": 666,
+   "total_tokens": 782,
+   "completion_tokens_details": {
+    "reasoning_tokens": 662
+   }
+  },
+  "seconds": 4.6,
+  "timings": {
+   "prompt_ms": 160.9,
+   "predicted_ms": 1933.2
+  },
+  "wrap": null
+ },
+ "routes/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nOn a square grid, take unit steps east or north from (0,0) to (7,5). Visit (3,2) and avoid both (1,2) and (5,4). How many different paths are allowed?\nDraft answer: 170\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "119"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 208266855
+  },
+  "usage": {
+   "prompt_tokens": 116,
+   "completion_tokens": 578,
+   "total_tokens": 694,
+   "completion_tokens_details": {
+    "reasoning_tokens": 574
+   }
+  },
+  "seconds": 7.68,
+  "timings": {
+   "prompt_ms": 162.3,
+   "predicted_ms": 2139.4
+  },
+  "wrap": null
+ },
+ "panels/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Choose a five-person panel from people 1 through 12. At least two must be from 1 through 5. People 2 and 7 cannot both serve. People 4 and 8 either both serve or both stay off. How many different panels are possible?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**232**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 180610177
+  },
+  "usage": {
+   "prompt_tokens": 89,
+   "completion_tokens": 1391,
+   "total_tokens": 1480,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1385
+   }
+  },
+  "seconds": 8.4,
+  "timings": {
+   "prompt_ms": 161.9,
+   "predicted_ms": 5574.9
+  },
+  "wrap": null
+ },
+ "panels/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nChoose a five-person panel from people 1 through 12. At least two must be from 1 through 5. People 2 and 7 cannot both serve. People 4 and 8 either both serve or both stay off. How many different panels are possible?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "107"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 180610177
+  },
+  "usage": {
+   "prompt_tokens": 115,
+   "completion_tokens": 3076,
+   "total_tokens": 3191,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 22.37,
+  "timings": {
+   "prompt_ms": 151.0,
+   "predicted_ms": 15002.0
+  },
+  "wrap": "budget"
+ },
+ "panels/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nChoose a five-person panel from people 1 through 12. At least two must be from 1 through 5. People 2 and 7 cannot both serve. People 4 and 8 either both serve or both stay off. How many different panels are possible?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "232"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 180610177
+  },
+  "usage": {
+   "prompt_tokens": 115,
+   "completion_tokens": 3076,
+   "total_tokens": 3191,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 23.53,
+  "timings": {
+   "prompt_ms": 162.6,
+   "predicted_ms": 13817.6
+  },
+  "wrap": "budget"
+ },
+ "panels/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Choose a five-person panel from people 1 through 12. At least two must be from 1 through 5. People 2 and 7 cannot both serve. People 4 and 8 either both serve or both stay off. How many different panels are possible?\nDraft answer: 232\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "232"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 180610177
+  },
+  "usage": {
+   "prompt_tokens": 97,
+   "completion_tokens": 846,
+   "total_tokens": 943,
+   "completion_tokens_details": {
+    "reasoning_tokens": 842
+   }
+  },
+  "seconds": 5.88,
+  "timings": {
+   "prompt_ms": 137.3,
+   "predicted_ms": 3841.3
+  },
+  "wrap": null
+ },
+ "panels/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nChoose a five-person panel from people 1 through 12. At least two must be from 1 through 5. People 2 and 7 cannot both serve. People 4 and 8 either both serve or both stay off. How many different panels are possible?\nDraft answer: 232\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "232"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 180610177
+  },
+  "usage": {
+   "prompt_tokens": 123,
+   "completion_tokens": 848,
+   "total_tokens": 971,
+   "completion_tokens_details": {
+    "reasoning_tokens": 844
+   }
+  },
+  "seconds": 10.21,
+  "timings": {
+   "prompt_ms": 170.3,
+   "predicted_ms": 3231.4
+  },
+  "wrap": null
+ },
+ "panels/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nChoose a five-person panel from people 1 through 12. At least two must be from 1 through 5. People 2 and 7 cannot both serve. People 4 and 8 either both serve or both stay off. How many different panels are possible?\nDraft answer: 232\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "\n[omitted]\n**232**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 180610177
+  },
+  "usage": {
+   "prompt_tokens": 123,
+   "completion_tokens": 3400,
+   "total_tokens": 3523,
+   "completion_tokens_details": {
+    "reasoning_tokens": 2742
+   }
+  },
+  "seconds": 19.21,
+  "timings": {
+   "prompt_ms": 188.6,
+   "predicted_ms": 14988.1
+  },
+  "wrap": null
+ },
+ "panels/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Choose a five-person panel from people 1 through 12. At least two must be from 1 through 5. People 2 and 7 cannot both serve. People 4 and 8 either both serve or both stay off. How many different panels are possible?\nDraft answer: 496\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "232"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 180610177
+  },
+  "usage": {
+   "prompt_tokens": 97,
+   "completion_tokens": 3076,
+   "total_tokens": 3173,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 19.49,
+  "timings": {
+   "prompt_ms": 146.0,
+   "predicted_ms": 13770.3
+  },
+  "wrap": "budget"
+ },
+ "panels/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nChoose a five-person panel from people 1 through 12. At least two must be from 1 through 5. People 2 and 7 cannot both serve. People 4 and 8 either both serve or both stay off. How many different panels are possible?\nDraft answer: 496\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "232"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 180610177
+  },
+  "usage": {
+   "prompt_tokens": 123,
+   "completion_tokens": 1493,
+   "total_tokens": 1616,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1489
+   }
+  },
+  "seconds": 5.76,
+  "timings": {
+   "prompt_ms": 156.6,
+   "predicted_ms": 5571.6
+  },
+  "wrap": null
+ },
+ "panels/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nChoose a five-person panel from people 1 through 12. At least two must be from 1 through 5. People 2 and 7 cannot both serve. People 4 and 8 either both serve or both stay off. How many different panels are possible?\nDraft answer: 496\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "232"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 180610177
+  },
+  "usage": {
+   "prompt_tokens": 123,
+   "completion_tokens": 3076,
+   "total_tokens": 3199,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 16.35,
+  "timings": {
+   "prompt_ms": 223.4,
+   "predicted_ms": 11425.5
+  },
+  "wrap": "budget"
+ },
+ "dispatch/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Two desks A and B start free at time 0. Process jobs in listed order (arrival,duration): (0,7),(1,5),(3,8),(4,3),(5,9),(9,4),(12,6),(13,8),(20,3). Assign each to the desk with the smaller current last finish time, breaking ties toward A, before considering maintenance. Start at the later of arrival and desk finish. If this would make a job on A overlap maintenance [10,15), delay its start to 15 without reassigning. Endpoints touching are fine. What is the sum of start time minus arrival over all jobs?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**42**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 91725737
+  },
+  "usage": {
+   "prompt_tokens": 174,
+   "completion_tokens": 1056,
+   "total_tokens": 1230,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1051
+   }
+  },
+  "seconds": 9.63,
+  "timings": {
+   "prompt_ms": 166.1,
+   "predicted_ms": 5017.2
+  },
+  "wrap": null
+ },
+ "dispatch/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nTwo desks A and B start free at time 0. Process jobs in listed order (arrival,duration): (0,7),(1,5),(3,8),(4,3),(5,9),(9,4),(12,6),(13,8),(20,3). Assign each to the desk with the smaller current last finish time, breaking ties toward A, before considering maintenance. Start at the later of arrival and desk finish. If this would make a job on A overlap maintenance [10,15), delay its start to 15 without reassigning. Endpoints touching are fine. What is the sum of start time minus arrival over all jobs?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "42"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 91725737
+  },
+  "usage": {
+   "prompt_tokens": 200,
+   "completion_tokens": 748,
+   "total_tokens": 948,
+   "completion_tokens_details": {
+    "reasoning_tokens": 745
+   }
+  },
+  "seconds": 9.24,
+  "timings": {
+   "prompt_ms": 183.8,
+   "predicted_ms": 2731.3
+  },
+  "wrap": null
+ },
+ "dispatch/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nTwo desks A and B start free at time 0. Process jobs in listed order (arrival,duration): (0,7),(1,5),(3,8),(4,3),(5,9),(9,4),(12,6),(13,8),(20,3). Assign each to the desk with the smaller current last finish time, breaking ties toward A, before considering maintenance. Start at the later of arrival and desk finish. If this would make a job on A overlap maintenance [10,15), delay its start to 15 without reassigning. Endpoints touching are fine. What is the sum of start time minus arrival over all jobs?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**32**\n[omitted]\n"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 91725737
+  },
+  "usage": {
+   "prompt_tokens": 200,
+   "completion_tokens": 470,
+   "total_tokens": 670,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3
+   }
+  },
+  "seconds": 8.71,
+  "timings": {
+   "prompt_ms": 173.1,
+   "predicted_ms": 1857.0
+  },
+  "wrap": null
+ },
+ "dispatch/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Two desks A and B start free at time 0. Process jobs in listed order (arrival,duration): (0,7),(1,5),(3,8),(4,3),(5,9),(9,4),(12,6),(13,8),(20,3). Assign each to the desk with the smaller current last finish time, breaking ties toward A, before considering maintenance. Start at the later of arrival and desk finish. If this would make a job on A overlap maintenance [10,15), delay its start to 15 without reassigning. Endpoints touching are fine. What is the sum of start time minus arrival over all jobs?\nDraft answer: 42\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "42"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 91725737
+  },
+  "usage": {
+   "prompt_tokens": 181,
+   "completion_tokens": 729,
+   "total_tokens": 910,
+   "completion_tokens_details": {
+    "reasoning_tokens": 726
+   }
+  },
+  "seconds": 10.38,
+  "timings": {
+   "prompt_ms": 181.6,
+   "predicted_ms": 3006.1
+  },
+  "wrap": null
+ },
+ "dispatch/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nTwo desks A and B start free at time 0. Process jobs in listed order (arrival,duration): (0,7),(1,5),(3,8),(4,3),(5,9),(9,4),(12,6),(13,8),(20,3). Assign each to the desk with the smaller current last finish time, breaking ties toward A, before considering maintenance. Start at the later of arrival and desk finish. If this would make a job on A overlap maintenance [10,15), delay its start to 15 without reassigning. Endpoints touching are fine. What is the sum of start time minus arrival over all jobs?\nDraft answer: 42\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "42"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 91725737
+  },
+  "usage": {
+   "prompt_tokens": 207,
+   "completion_tokens": 769,
+   "total_tokens": 976,
+   "completion_tokens_details": {
+    "reasoning_tokens": 766
+   }
+  },
+  "seconds": 7.72,
+  "timings": {
+   "prompt_ms": 190.7,
+   "predicted_ms": 3476.7
+  },
+  "wrap": null
+ },
+ "dispatch/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nTwo desks A and B start free at time 0. Process jobs in listed order (arrival,duration): (0,7),(1,5),(3,8),(4,3),(5,9),(9,4),(12,6),(13,8),(20,3). Assign each to the desk with the smaller current last finish time, breaking ties toward A, before considering maintenance. Start at the later of arrival and desk finish. If this would make a job on A overlap maintenance [10,15), delay its start to 15 without reassigning. Endpoints touching are fine. What is the sum of start time minus arrival over all jobs?\nDraft answer: 42\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "42"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 91725737
+  },
+  "usage": {
+   "prompt_tokens": 207,
+   "completion_tokens": 1028,
+   "total_tokens": 1235,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1025
+   }
+  },
+  "seconds": 11.17,
+  "timings": {
+   "prompt_ms": 204.1,
+   "predicted_ms": 4369.3
+  },
+  "wrap": null
+ },
+ "dispatch/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Two desks A and B start free at time 0. Process jobs in listed order (arrival,duration): (0,7),(1,5),(3,8),(4,3),(5,9),(9,4),(12,6),(13,8),(20,3). Assign each to the desk with the smaller current last finish time, breaking ties toward A, before considering maintenance. Start at the later of arrival and desk finish. If this would make a job on A overlap maintenance [10,15), delay its start to 15 without reassigning. Endpoints touching are fine. What is the sum of start time minus arrival over all jobs?\nDraft answer: 32\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "39"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 91725737
+  },
+  "usage": {
+   "prompt_tokens": 181,
+   "completion_tokens": 786,
+   "total_tokens": 967,
+   "completion_tokens_details": {
+    "reasoning_tokens": 783
+   }
+  },
+  "seconds": 6.53,
+  "timings": {
+   "prompt_ms": 223.3,
+   "predicted_ms": 4274.3
+  },
+  "wrap": null
+ },
+ "dispatch/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nTwo desks A and B start free at time 0. Process jobs in listed order (arrival,duration): (0,7),(1,5),(3,8),(4,3),(5,9),(9,4),(12,6),(13,8),(20,3). Assign each to the desk with the smaller current last finish time, breaking ties toward A, before considering maintenance. Start at the later of arrival and desk finish. If this would make a job on A overlap maintenance [10,15), delay its start to 15 without reassigning. Endpoints touching are fine. What is the sum of start time minus arrival over all jobs?\nDraft answer: 32\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "42"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 91725737
+  },
+  "usage": {
+   "prompt_tokens": 207,
+   "completion_tokens": 934,
+   "total_tokens": 1141,
+   "completion_tokens_details": {
+    "reasoning_tokens": 931
+   }
+  },
+  "seconds": 6.91,
+  "timings": {
+   "prompt_ms": 180.7,
+   "predicted_ms": 2661.8
+  },
+  "wrap": null
+ },
+ "dispatch/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nTwo desks A and B start free at time 0. Process jobs in listed order (arrival,duration): (0,7),(1,5),(3,8),(4,3),(5,9),(9,4),(12,6),(13,8),(20,3). Assign each to the desk with the smaller current last finish time, breaking ties toward A, before considering maintenance. Start at the later of arrival and desk finish. If this would make a job on A overlap maintenance [10,15), delay its start to 15 without reassigning. Endpoints touching are fine. What is the sum of start time minus arrival over all jobs?\nDraft answer: 32\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "36"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 91725737
+  },
+  "usage": {
+   "prompt_tokens": 207,
+   "completion_tokens": 3075,
+   "total_tokens": 3282,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 33.72,
+  "timings": {
+   "prompt_ms": 168.9,
+   "predicted_ms": 21707.1
+  },
+  "wrap": "budget"
+ },
+ "backlog/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Start day 1 with 23 units, no orders in transit and no backlog. Daily demand for eight days is 9,11,8,16,7,15,18,5. Each morning receive due orders, then serve old backlog and new demand from stock. Carry unmet units forward as backlog. Each evening if stock plus units in transit minus backlog is strictly below 12, order one lot of 20 arriving on the morning of day d+2, where d is today. Sum the eight evening backlog counts, counting a unit again each day it remains unfilled.\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "44"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 220885862
+  },
+  "usage": {
+   "prompt_tokens": 158,
+   "completion_tokens": 1000,
+   "total_tokens": 1158,
+   "completion_tokens_details": {
+    "reasoning_tokens": 997
+   }
+  },
+  "seconds": 9.24,
+  "timings": {
+   "prompt_ms": 157.9,
+   "predicted_ms": 4994.7
+  },
+  "wrap": null
+ },
+ "backlog/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nStart day 1 with 23 units, no orders in transit and no backlog. Daily demand for eight days is 9,11,8,16,7,15,18,5. Each morning receive due orders, then serve old backlog and new demand from stock. Carry unmet units forward as backlog. Each evening if stock plus units in transit minus backlog is strictly below 12, order one lot of 20 arriving on the morning of day d+2, where d is today. Sum the eight evening backlog counts, counting a unit again each day it remains unfilled.\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "56"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 220885862
+  },
+  "usage": {
+   "prompt_tokens": 184,
+   "completion_tokens": 675,
+   "total_tokens": 859,
+   "completion_tokens_details": {
+    "reasoning_tokens": 672
+   }
+  },
+  "seconds": 7.34,
+  "timings": {
+   "prompt_ms": 186.1,
+   "predicted_ms": 2729.7
+  },
+  "wrap": null
+ },
+ "backlog/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nStart day 1 with 23 units, no orders in transit and no backlog. Daily demand for eight days is 9,11,8,16,7,15,18,5. Each morning receive due orders, then serve old backlog and new demand from stock. Carry unmet units forward as backlog. Each evening if stock plus units in transit minus backlog is strictly below 12, order one lot of 20 arriving on the morning of day d+2, where d is today. Sum the eight evening backlog counts, counting a unit again each day it remains unfilled.\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "38"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 220885862
+  },
+  "usage": {
+   "prompt_tokens": 184,
+   "completion_tokens": 3075,
+   "total_tokens": 3259,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 29.12,
+  "timings": {
+   "prompt_ms": 169.5,
+   "predicted_ms": 22940.4
+  },
+  "wrap": "budget"
+ },
+ "backlog/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Start day 1 with 23 units, no orders in transit and no backlog. Daily demand for eight days is 9,11,8,16,7,15,18,5. Each morning receive due orders, then serve old backlog and new demand from stock. Carry unmet units forward as backlog. Each evening if stock plus units in transit minus backlog is strictly below 12, order one lot of 20 arriving on the morning of day d+2, where d is today. Sum the eight evening backlog counts, counting a unit again each day it remains unfilled.\nDraft answer: 44\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "44"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 220885862
+  },
+  "usage": {
+   "prompt_tokens": 165,
+   "completion_tokens": 640,
+   "total_tokens": 805,
+   "completion_tokens_details": {
+    "reasoning_tokens": 637
+   }
+  },
+  "seconds": 2.95,
+  "timings": {
+   "prompt_ms": 156.2,
+   "predicted_ms": 2096.2
+  },
+  "wrap": null
+ },
+ "backlog/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nStart day 1 with 23 units, no orders in transit and no backlog. Daily demand for eight days is 9,11,8,16,7,15,18,5. Each morning receive due orders, then serve old backlog and new demand from stock. Carry unmet units forward as backlog. Each evening if stock plus units in transit minus backlog is strictly below 12, order one lot of 20 arriving on the morning of day d+2, where d is today. Sum the eight evening backlog counts, counting a unit again each day it remains unfilled.\nDraft answer: 44\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "44"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 220885862
+  },
+  "usage": {
+   "prompt_tokens": 191,
+   "completion_tokens": 760,
+   "total_tokens": 951,
+   "completion_tokens_details": {
+    "reasoning_tokens": 757
+   }
+  },
+  "seconds": 4.87,
+  "timings": {
+   "prompt_ms": 187.6,
+   "predicted_ms": 3281.6
+  },
+  "wrap": null
+ },
+ "backlog/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nStart day 1 with 23 units, no orders in transit and no backlog. Daily demand for eight days is 9,11,8,16,7,15,18,5. Each morning receive due orders, then serve old backlog and new demand from stock. Carry unmet units forward as backlog. Each evening if stock plus units in transit minus backlog is strictly below 12, order one lot of 20 arriving on the morning of day d+2, where d is today. Sum the eight evening backlog counts, counting a unit again each day it remains unfilled.\nDraft answer: 44\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "36"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 220885862
+  },
+  "usage": {
+   "prompt_tokens": 191,
+   "completion_tokens": 3075,
+   "total_tokens": 3266,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 25.77,
+  "timings": {
+   "prompt_ms": 167.9,
+   "predicted_ms": 21939.3
+  },
+  "wrap": "budget"
+ },
+ "backlog/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Start day 1 with 23 units, no orders in transit and no backlog. Daily demand for eight days is 9,11,8,16,7,15,18,5. Each morning receive due orders, then serve old backlog and new demand from stock. Carry unmet units forward as backlog. Each evening if stock plus units in transit minus backlog is strictly below 12, order one lot of 20 arriving on the morning of day d+2, where d is today. Sum the eight evening backlog counts, counting a unit again each day it remains unfilled.\nDraft answer: 13\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "21"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 220885862
+  },
+  "usage": {
+   "prompt_tokens": 165,
+   "completion_tokens": 1020,
+   "total_tokens": 1185,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1017
+   }
+  },
+  "seconds": 8.54,
+  "timings": {
+   "prompt_ms": 156.5,
+   "predicted_ms": 3402.3
+  },
+  "wrap": null
+ },
+ "backlog/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nStart day 1 with 23 units, no orders in transit and no backlog. Daily demand for eight days is 9,11,8,16,7,15,18,5. Each morning receive due orders, then serve old backlog and new demand from stock. Carry unmet units forward as backlog. Each evening if stock plus units in transit minus backlog is strictly below 12, order one lot of 20 arriving on the morning of day d+2, where d is today. Sum the eight evening backlog counts, counting a unit again each day it remains unfilled.\nDraft answer: 13\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "44"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 220885862
+  },
+  "usage": {
+   "prompt_tokens": 191,
+   "completion_tokens": 857,
+   "total_tokens": 1048,
+   "completion_tokens_details": {
+    "reasoning_tokens": 854
+   }
+  },
+  "seconds": 11.43,
+  "timings": {
+   "prompt_ms": 178.6,
+   "predicted_ms": 2865.8
+  },
+  "wrap": null
+ },
+ "backlog/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nStart day 1 with 23 units, no orders in transit and no backlog. Daily demand for eight days is 9,11,8,16,7,15,18,5. Each morning receive due orders, then serve old backlog and new demand from stock. Carry unmet units forward as backlog. Each evening if stock plus units in transit minus backlog is strictly below 12, order one lot of 20 arriving on the morning of day d+2, where d is today. Sum the eight evening backlog counts, counting a unit again each day it remains unfilled.\nDraft answer: 13\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "44"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 220885862
+  },
+  "usage": {
+   "prompt_tokens": 191,
+   "completion_tokens": 3075,
+   "total_tokens": 3266,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 33.64,
+  "timings": {
+   "prompt_ms": 171.5,
+   "predicted_ms": 22489.2
+  },
+  "wrap": "budget"
+ },
+ "crates/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Pack weights 5,13,7,17,9,14,8,11,6,10,4 in this order into bins of capacity 30. Use the fullest existing bin that can accept the item, ties to the oldest. Open a new bin only if necessary. Bins are numbered from 1 in creation order. What is the sum over bins of bin number times final load?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "249"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 245768104
+  },
+  "usage": {
+   "prompt_tokens": 120,
+   "completion_tokens": 896,
+   "total_tokens": 1016,
+   "completion_tokens_details": {
+    "reasoning_tokens": 892
+   }
+  },
+  "seconds": 8.01,
+  "timings": {
+   "prompt_ms": 163.9,
+   "predicted_ms": 4484.2
+  },
+  "wrap": null
+ },
+ "crates/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nPack weights 5,13,7,17,9,14,8,11,6,10,4 in this order into bins of capacity 30. Use the fullest existing bin that can accept the item, ties to the oldest. Open a new bin only if necessary. Bins are numbered from 1 in creation order. What is the sum over bins of bin number times final load?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "249"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 245768104
+  },
+  "usage": {
+   "prompt_tokens": 146,
+   "completion_tokens": 866,
+   "total_tokens": 1012,
+   "completion_tokens_details": {
+    "reasoning_tokens": 862
+   }
+  },
+  "seconds": 11.38,
+  "timings": {
+   "prompt_ms": 200.5,
+   "predicted_ms": 4218.1
+  },
+  "wrap": null
+ },
+ "crates/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nPack weights 5,13,7,17,9,14,8,11,6,10,4 in this order into bins of capacity 30. Use the fullest existing bin that can accept the item, ties to the oldest. Open a new bin only if necessary. Bins are numbered from 1 in creation order. What is the sum over bins of bin number times final load?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "253"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 245768104
+  },
+  "usage": {
+   "prompt_tokens": 146,
+   "completion_tokens": 1388,
+   "total_tokens": 1534,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1384
+   }
+  },
+  "seconds": 7.12,
+  "timings": {
+   "prompt_ms": 177.8,
+   "predicted_ms": 4780.5
+  },
+  "wrap": null
+ },
+ "crates/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Pack weights 5,13,7,17,9,14,8,11,6,10,4 in this order into bins of capacity 30. Use the fullest existing bin that can accept the item, ties to the oldest. Open a new bin only if necessary. Bins are numbered from 1 in creation order. What is the sum over bins of bin number times final load?\nDraft answer: 253\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "253"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 245768104
+  },
+  "usage": {
+   "prompt_tokens": 128,
+   "completion_tokens": 715,
+   "total_tokens": 843,
+   "completion_tokens_details": {
+    "reasoning_tokens": 711
+   }
+  },
+  "seconds": 12.09,
+  "timings": {
+   "prompt_ms": 178.7,
+   "predicted_ms": 2772.1
+  },
+  "wrap": null
+ },
+ "crates/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nPack weights 5,13,7,17,9,14,8,11,6,10,4 in this order into bins of capacity 30. Use the fullest existing bin that can accept the item, ties to the oldest. Open a new bin only if necessary. Bins are numbered from 1 in creation order. What is the sum over bins of bin number times final load?\nDraft answer: 253\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "249"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 245768104
+  },
+  "usage": {
+   "prompt_tokens": 154,
+   "completion_tokens": 989,
+   "total_tokens": 1143,
+   "completion_tokens_details": {
+    "reasoning_tokens": 985
+   }
+  },
+  "seconds": 9.01,
+  "timings": {
+   "prompt_ms": 176.1,
+   "predicted_ms": 4443.5
+  },
+  "wrap": null
+ },
+ "crates/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nPack weights 5,13,7,17,9,14,8,11,6,10,4 in this order into bins of capacity 30. Use the fullest existing bin that can accept the item, ties to the oldest. Open a new bin only if necessary. Bins are numbered from 1 in creation order. What is the sum over bins of bin number times final load?\nDraft answer: 253\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "253"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 245768104
+  },
+  "usage": {
+   "prompt_tokens": 154,
+   "completion_tokens": 1214,
+   "total_tokens": 1368,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1210
+   }
+  },
+  "seconds": 6.17,
+  "timings": {
+   "prompt_ms": 166.0,
+   "predicted_ms": 4585.3
+  },
+  "wrap": null
+ },
+ "crates/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Pack weights 5,13,7,17,9,14,8,11,6,10,4 in this order into bins of capacity 30. Use the fullest existing bin that can accept the item, ties to the oldest. Open a new bin only if necessary. Bins are numbered from 1 in creation order. What is the sum over bins of bin number times final load?\nDraft answer: 249\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "253"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 245768104
+  },
+  "usage": {
+   "prompt_tokens": 128,
+   "completion_tokens": 1017,
+   "total_tokens": 1145,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1013
+   }
+  },
+  "seconds": 7.4,
+  "timings": {
+   "prompt_ms": 179.5,
+   "predicted_ms": 3534.1
+  },
+  "wrap": null
+ },
+ "crates/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nPack weights 5,13,7,17,9,14,8,11,6,10,4 in this order into bins of capacity 30. Use the fullest existing bin that can accept the item, ties to the oldest. Open a new bin only if necessary. Bins are numbered from 1 in creation order. What is the sum over bins of bin number times final load?\nDraft answer: 249\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "249"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 245768104
+  },
+  "usage": {
+   "prompt_tokens": 154,
+   "completion_tokens": 538,
+   "total_tokens": 692,
+   "completion_tokens_details": {
+    "reasoning_tokens": 534
+   }
+  },
+  "seconds": 5.99,
+  "timings": {
+   "prompt_ms": 217.4,
+   "predicted_ms": 2412.5
+  },
+  "wrap": null
+ },
+ "crates/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nPack weights 5,13,7,17,9,14,8,11,6,10,4 in this order into bins of capacity 30. Use the fullest existing bin that can accept the item, ties to the oldest. Open a new bin only if necessary. Bins are numbered from 1 in creation order. What is the sum over bins of bin number times final load?\nDraft answer: 249\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "253"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 245768104
+  },
+  "usage": {
+   "prompt_tokens": 154,
+   "completion_tokens": 872,
+   "total_tokens": 1026,
+   "completion_tokens_details": {
+    "reasoning_tokens": 868
+   }
+  },
+  "seconds": 9.63,
+  "timings": {
+   "prompt_ms": 161.3,
+   "predicted_ms": 4804.7
+  },
+  "wrap": null
+ }
+}

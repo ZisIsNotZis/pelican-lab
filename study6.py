@@ -16,12 +16,15 @@ from lab import HOST, ask, pool
 from checkpoint4 import normalize_output
 from evaluate4 import unfence
 
-ARMS = ('blank', 'neutral', 'medium')
+WIDE = __name__ == '__main__' and '--wide' in sys.argv
+LIMIT = 8192 if WIDE else 4096
+ARMS = ('blank', 'medium') if WIDE else ('blank', 'neutral', 'medium')
 STATES = ('none', 'right', 'wrong')
-SECOND = __name__ == '__main__' and '--second' in sys.argv
+SECOND = WIDE or __name__ == '__main__' and '--second' in sys.argv
 BATCH = 'harder' if SECOND else 'pilot'
 CASES = harder6.CASES if SECOND else pilot6.CASES | ops6.CASES
-PUBLIC = Path('harder6.json' if SECOND else 'receipts6.json')
+STORE = 'wide' if WIDE else BATCH
+PUBLIC = Path('wide6.json' if WIDE else 'harder6.json' if SECOND else 'receipts6.json')
 
 
 def design():
@@ -46,14 +49,14 @@ def backend():
 
 def collect(job):
     name, seed, messages = job
-    d = Path('work6')/BATCH/name
+    d = Path('work6')/STORE/name
     d.mkdir(parents=True, exist_ok=True)
     p = d/'messages.json'
     if p.exists():
         assert json.loads(p.read_text()) == messages
     else:
         p.write_text(json.dumps(messages, ensure_ascii=False))
-    ask(d/'output.json', messages, seed, 'high', 4096)
+    ask(d/'output.json', messages, seed, 'high', LIMIT)
 
 
 def edge(line):
@@ -80,10 +83,13 @@ def diagnostic(s):
 def project():
     data = {}
     for name, _, messages in design():
-        d = Path('work6')/BATCH/name
+        d = Path('work6')/STORE/name
         assert json.loads((d/'messages.json').read_text()) == messages
         raw = json.loads((d/'output.json').read_text())
         data[name] = dict(messages=messages, **normalize_output(raw, name))
+        wrap = raw['usage']['completion_tokens_details'].get('reasoning_wrap_up')
+        assert wrap in (None, 'budget')
+        data[name]['wrap'] = wrap
         msg = data[name]['choices'][0]['message']
         original = msg['content']
         msg['content'] = public_body(original)
@@ -111,14 +117,14 @@ def score(data):
         key, state, arm = name.split('/')
         _, gold, foil, _ = CASES[key]
         a = data[name]
-        assert a['params'] == dict(model='default', seed=seed, max_tokens=4096,
+        assert a['params'] == dict(model='default', seed=seed, max_tokens=LIMIT,
                                    temperature=.7, top_p=.95, reasoning_effort='high')
         assert a['messages'] == messages
         c, u = a['choices'][0], a['usage']
         assert u['total_tokens'] == u['prompt_tokens'] + u['completion_tokens']
         s = c['message']['content'] or ''
         raw, clean = [classify(t, c['finish_reason'], gold, foil) for t in (s, unfence(s))]
-        rows[key,state,arm] = dict(raw=raw, clean=clean,
+        rows[key,state,arm] = dict(raw=raw, clean=clean, budget=a['wrap']=='budget',
             number=classify(diagnostic(s), c['finish_reason'], gold, foil),
             bold=classify(edge(s).strip('*'), c['finish_reason'], gold, foil), empty=not s.strip(),
             prompt=u['prompt_tokens'], completion=u['completion_tokens'],
@@ -133,7 +139,7 @@ def report(rows):
             g = [rows[k,state,arm] for k in CASES]
             print(state, arm, Counter(r['raw'] for r in g), Counter(r['clean'] for r in g))
             print({m:round(sum(r[m] for r in g),2) for m in
-                   ('prompt','reason','completion','total','seconds','service_ms','empty')})
+                   ('prompt','reason','completion','total','seconds','service_ms','empty','budget')})
             if arm != 'blank':
                 base = [rows[k,state,'blank'] for k in CASES]
                 print('extra',set(x['prompt']-b['prompt'] for x,b in zip(g,base)),
@@ -150,7 +156,7 @@ def report(rows):
 def smoke():
     pilot6.verify()
     ops6.verify()
-    assert len(CASES) == (6 if SECOND else 8) and len(list(design())) == 9*len(CASES)
+    assert len(CASES) == (6 if SECOND else 8) and len(list(design())) == len(STATES)*len(ARMS)*len(CASES)
     assert diagnostic('**12**\ntext\n13') == '' and diagnostic('\n**12**\ntext') == '12'
     for s, finish, expected in [(' 023 ', 'stop','hit'),('24','stop','foil'),
             ('25','stop','other'),('23','length','unfinished'),('','stop','empty'),
@@ -161,11 +167,11 @@ def smoke():
 
 if __name__ == '__main__':
     smoke()
-    mode = next((a for a in sys.argv[1:] if a!='--second'),'audit')
+    mode = next((a for a in sys.argv[1:] if a not in ('--second','--wide')),'audit')
     if mode == 'run':
         backend()
         jobs = list(design())
-        random.Random(6032 if SECOND else 6031).shuffle(jobs)
+        random.Random(6033 if WIDE else 6032 if SECOND else 6031).shuffle(jobs)
         pool(collect,jobs)
         backend()
     elif mode == 'export':
