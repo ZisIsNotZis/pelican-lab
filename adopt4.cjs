@@ -18,6 +18,7 @@ for(const width of [1280,390]){
  await p.selectOption('#metric','score');assert.notEqual(prev,await p.locator('#totals').innerText());
  await p.selectOption('#domain','sql');await p.selectOption('#sample','session_gaps');assert.match(await p.locator('#task-text').innerText(),/30 minutes/);
  await p.selectOption('#domain','all');await p.selectOption('#split','none');assert.equal(await p.locator('#sample option').count(),2);
+ await p.selectOption('#split','repeat');assert.equal(await p.locator('#sample option').count(),30);assert.equal(await p.locator('#examples .answer').count(),3);
  await p.selectOption('#split','probe');assert.equal(await p.locator('#sample option').count(),10);
  await p.selectOption('#split','pilot');assert.equal(await p.locator('#sample option').count(),10);
  assert.equal(await p.locator('#pictures img').count(),17);
@@ -28,5 +29,5 @@ for(const width of [1280,390]){
  await p.selectOption('#limit','8192');assert.match(await p.locator('#total').innerText(),/^80 /);
  await p.close();
 }
-}finally{await ctx.close()}
+}finally{await ctx.close();fs.rmSync(dir,{recursive:true,force:true})}
 })().catch(e=>{console.error(e);process.exitCode=1});

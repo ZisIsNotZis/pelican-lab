@@ -32,7 +32,7 @@ def assemble():
  Path('transfer.html').write_text(page)
  with zipfile.ZipFile('third.zip') as src, zipfile.ZipFile('transfer.tmp','w',compression=zipfile.ZIP_DEFLATED) as dst:
   for n in src.namelist():dst.writestr(n,src.read(n))
-  for n in ['transfer.html','FOURTH.md','TRANSFER.md']+[str(p) for p in Path('mechanism/second').glob('rep-*-none-long/image.png')]:dst.write(n)
+  for n in ['transfer.html','FOURTH.md','TRANSFER.md']+[f'mechanism/second/rep-{seed}-none-long/image.png' for seed in (8009,8101,8209,8311,8419,8521)]:dst.write(n)
   dst.writestr('transfer-data.json',json.dumps(db,ensure_ascii=False,indent=1))
  with zipfile.ZipFile('transfer.tmp') as z:
   assert z.testzip() is None
