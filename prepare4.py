@@ -9,12 +9,13 @@ names={k:v for d,values in [
  ('sql','销售汇总 月度变化 会话拆分 工单快照 库存数量 三十日复购 在院统计 订阅状态')
 ] for k,v in zip(task(d).TASKS,values.split(),strict=True)}
 def dashboard():
+ from dashboard6 import section
  from study5 import score, PREFIX, PUBLIC, smoke
  smoke()
  rows=score(json.loads(PUBLIC.read_text()))
  data=json.dumps(dict(prefix=PREFIX,rows=rows),ensure_ascii=False).replace('<',r'\u003c').replace('>',r'\u003e').replace('&',r'\u0026')
  verdict=Path('FIFTH.md').read_text().split('\n\n')[1]
- return Path('dashboard5.template').read_text().replace('__VERDICT__',escape(verdict)).replace('__DATA__',data)
+ return Path('dashboard5.template').read_text().replace('__DRAFTS__',section()).replace('__VERDICT__',escape(verdict)).replace('__DATA__',data)
 
 def assemble():
  assert len(names)==50
@@ -42,7 +43,7 @@ def assemble():
   for n in src.namelist():dst.writestr(n,src.read(n))
   for n in ['transfer.html','FOURTH.md','TRANSFER.md']+[f'mechanism/second/rep-{seed}-none-long/image.png' for seed in (8009,8101,8209,8311,8419,8521)]:dst.write(n)
   dst.writestr('dashboard.html',dashboard())
-  for f in ('FIFTH.md','DESIGN5.md','receipts5.json'):dst.write(f)
+  for f in ('FIFTH.md','DESIGN5.md','receipts5.json','SIXTH.md','DESIGN6.md','receipts6.json','harder6.json','wide6.json','budget6.json'):dst.write(f)
   dst.writestr('transfer-data.json',json.dumps(db,ensure_ascii=False,indent=1))
  with zipfile.ZipFile('transfer.tmp') as z:
   assert z.testzip() is None

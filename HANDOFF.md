@@ -1,8 +1,8 @@
 # Pelican Lab 复核入口
 
-[机制研究正在进行](THEORY.md)。前五轮的使用建议是阶段结论。
+[机制研究正在进行](THEORY.md)。前五轮的使用建议是阶段结论。第六轮已完成[候选与预算筛查](SIXTH.md)，尚未独立确认。
 
-两轮跨任务采集已结束。第五轮 18 道新题、72 份[回执](receipts5.json)见[对象任务报告](FIFTH.md)。第四轮 50 道题共 310 份回执，含换种子复测的 90 份。54 份写作交付均有匿名条目分和评语。结论和适用边界见 [研究报告](FOURTH.md)，预设与评分变更见 [跨任务方案](TRANSFER.md)。
+第五轮 18 道新题、72 份[回执](receipts5.json)见[对象任务报告](FIFTH.md)。第四轮 50 道题共 310 份回执，含换种子复测的 90 份。54 份写作交付均有匿名条目分和评语。结论和适用边界见 [研究报告](FOURTH.md)，预设与评分变更见 [跨任务方案](TRANSFER.md)。
 
 ## 看图与逐题核对
 
@@ -16,6 +16,10 @@
 python3 -c "from pathlib import Path; import zipfile; assert not any(Path(p).exists() for p in ('work4','mechanism')); zipfile.ZipFile('checkpoint.zip').extractall('.')"
 python3 study5.py
 python3 audit4.py
+python3 study6.py
+python3 study6.py --second
+python3 study6.py --wide
+python3 compare6.py
 python3 prepare4.py
 ```
 
@@ -30,3 +34,5 @@ env -u DISPLAY -u WAYLAND_DISPLAY node adopt4.cjs /path/to/dashboard.html
 ## 数据边界
 
 checkpoint.zip 仅保留公开字段，不能恢复推理正文。不要将私有历史合并到公开分支，也不要镜像推送。新实验应独立存放，避免覆盖既有回执或把新任务混入冻结分母。
+
+第六轮三个命令分别对应首批、难题与提高上限。compare6.py 还需要第四轮解压数据。公开回执省略解释段落，保留足以重算原样、加粗和首尾数值的字段。服务预算标记单独保留。不要把本地 work6 加入版本控制。
