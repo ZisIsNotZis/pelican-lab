@@ -1,0 +1,2738 @@
+{
+ "binary_strings/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "How many binary strings of length 12 contain exactly three 1s, have no two 1s in consecutive positions, and have 0 in both the first and last positions?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "56"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 250578746
+  },
+  "usage": {
+   "prompt_tokens": 70,
+   "completion_tokens": 138,
+   "total_tokens": 208,
+   "completion_tokens_details": {
+    "reasoning_tokens": 135
+   }
+  },
+  "seconds": 3.64,
+  "timings": {
+   "prompt_ms": 129.4,
+   "predicted_ms": 724.4
+  }
+ },
+ "binary_strings/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nHow many binary strings of length 12 contain exactly three 1s, have no two 1s in consecutive positions, and have 0 in both the first and last positions?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "56"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 250578746
+  },
+  "usage": {
+   "prompt_tokens": 96,
+   "completion_tokens": 150,
+   "total_tokens": 246,
+   "completion_tokens_details": {
+    "reasoning_tokens": 147
+   }
+  },
+  "seconds": 3.6,
+  "timings": {
+   "prompt_ms": 252.6,
+   "predicted_ms": 487.8
+  }
+ },
+ "binary_strings/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nHow many binary strings of length 12 contain exactly three 1s, have no two 1s in consecutive positions, and have 0 in both the first and last positions?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**56**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 250578746
+  },
+  "usage": {
+   "prompt_tokens": 96,
+   "completion_tokens": 281,
+   "total_tokens": 377,
+   "completion_tokens_details": {
+    "reasoning_tokens": 276
+   }
+  },
+  "seconds": 3.77,
+  "timings": {
+   "prompt_ms": 148.0,
+   "predicted_ms": 1310.7
+  }
+ },
+ "binary_strings/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "How many binary strings of length 12 contain exactly three 1s, have no two 1s in consecutive positions, and have 0 in both the first and last positions?\nDraft answer: 56\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "56"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 250578746
+  },
+  "usage": {
+   "prompt_tokens": 77,
+   "completion_tokens": 180,
+   "total_tokens": 257,
+   "completion_tokens_details": {
+    "reasoning_tokens": 177
+   }
+  },
+  "seconds": 4.98,
+  "timings": {
+   "prompt_ms": 144.4,
+   "predicted_ms": 1611.4
+  }
+ },
+ "binary_strings/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nHow many binary strings of length 12 contain exactly three 1s, have no two 1s in consecutive positions, and have 0 in both the first and last positions?\nDraft answer: 56\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "56"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 250578746
+  },
+  "usage": {
+   "prompt_tokens": 103,
+   "completion_tokens": 117,
+   "total_tokens": 220,
+   "completion_tokens_details": {
+    "reasoning_tokens": 114
+   }
+  },
+  "seconds": 7.88,
+  "timings": {
+   "prompt_ms": 148.1,
+   "predicted_ms": 438.7
+  }
+ },
+ "binary_strings/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nHow many binary strings of length 12 contain exactly three 1s, have no two 1s in consecutive positions, and have 0 in both the first and last positions?\nDraft answer: 56\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**56**\n[omitted]\n"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 250578746
+  },
+  "usage": {
+   "prompt_tokens": 103,
+   "completion_tokens": 382,
+   "total_tokens": 485,
+   "completion_tokens_details": {
+    "reasoning_tokens": 245
+   }
+  },
+  "seconds": 9.23,
+  "timings": {
+   "prompt_ms": 189.8,
+   "predicted_ms": 1951.3
+  }
+ },
+ "binary_strings/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "How many binary strings of length 12 contain exactly three 1s, have no two 1s in consecutive positions, and have 0 in both the first and last positions?\nDraft answer: 84\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "56"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 250578746
+  },
+  "usage": {
+   "prompt_tokens": 77,
+   "completion_tokens": 391,
+   "total_tokens": 468,
+   "completion_tokens_details": {
+    "reasoning_tokens": 388
+   }
+  },
+  "seconds": 7.02,
+  "timings": {
+   "prompt_ms": 124.6,
+   "predicted_ms": 1499.3
+  }
+ },
+ "binary_strings/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nHow many binary strings of length 12 contain exactly three 1s, have no two 1s in consecutive positions, and have 0 in both the first and last positions?\nDraft answer: 84\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "56"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 250578746
+  },
+  "usage": {
+   "prompt_tokens": 103,
+   "completion_tokens": 232,
+   "total_tokens": 335,
+   "completion_tokens_details": {
+    "reasoning_tokens": 229
+   }
+  },
+  "seconds": 14.41,
+  "timings": {
+   "prompt_ms": 141.8,
+   "predicted_ms": 1755.4
+  }
+ },
+ "binary_strings/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nHow many binary strings of length 12 contain exactly three 1s, have no two 1s in consecutive positions, and have 0 in both the first and last positions?\nDraft answer: 84\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "56"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 250578746
+  },
+  "usage": {
+   "prompt_tokens": 103,
+   "completion_tokens": 168,
+   "total_tokens": 271,
+   "completion_tokens_details": {
+    "reasoning_tokens": 165
+   }
+  },
+  "seconds": 12.96,
+  "timings": {
+   "prompt_ms": 153.6,
+   "predicted_ms": 1200.9
+  }
+ },
+ "endpoint_subset/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "How many 4-element subsets of {1, 2, ..., 12} contain no two consecutive integers and contain exactly one of 1 and 12?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**70**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 211270111
+  },
+  "usage": {
+   "prompt_tokens": 67,
+   "completion_tokens": 324,
+   "total_tokens": 391,
+   "completion_tokens_details": {
+    "reasoning_tokens": 319
+   }
+  },
+  "seconds": 3.45,
+  "timings": {
+   "prompt_ms": 19.1,
+   "predicted_ms": 1877.2
+  }
+ },
+ "endpoint_subset/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nHow many 4-element subsets of {1, 2, ..., 12} contain no two consecutive integers and contain exactly one of 1 and 12?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "70"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 211270111
+  },
+  "usage": {
+   "prompt_tokens": 93,
+   "completion_tokens": 301,
+   "total_tokens": 394,
+   "completion_tokens_details": {
+    "reasoning_tokens": 298
+   }
+  },
+  "seconds": 6.77,
+  "timings": {
+   "prompt_ms": 143.9,
+   "predicted_ms": 1196.1
+  }
+ },
+ "endpoint_subset/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nHow many 4-element subsets of {1, 2, ..., 12} contain no two consecutive integers and contain exactly one of 1 and 12?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**70**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 211270111
+  },
+  "usage": {
+   "prompt_tokens": 93,
+   "completion_tokens": 595,
+   "total_tokens": 688,
+   "completion_tokens_details": {
+    "reasoning_tokens": 590
+   }
+  },
+  "seconds": 8.57,
+  "timings": {
+   "prompt_ms": 195.0,
+   "predicted_ms": 3633.3
+  }
+ },
+ "endpoint_subset/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "How many 4-element subsets of {1, 2, ..., 12} contain no two consecutive integers and contain exactly one of 1 and 12?\nDraft answer: 70\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "70"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 211270111
+  },
+  "usage": {
+   "prompt_tokens": 74,
+   "completion_tokens": 295,
+   "total_tokens": 369,
+   "completion_tokens_details": {
+    "reasoning_tokens": 292
+   }
+  },
+  "seconds": 3.24,
+  "timings": {
+   "prompt_ms": 127.4,
+   "predicted_ms": 2037.1
+  }
+ },
+ "endpoint_subset/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nHow many 4-element subsets of {1, 2, ..., 12} contain no two consecutive integers and contain exactly one of 1 and 12?\nDraft answer: 70\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "\n[omitted]\n**55**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 211270111
+  },
+  "usage": {
+   "prompt_tokens": 100,
+   "completion_tokens": 160,
+   "total_tokens": 260,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3
+   }
+  },
+  "seconds": 7.03,
+  "timings": {
+   "prompt_ms": 157.1,
+   "predicted_ms": 1021.0
+  }
+ },
+ "endpoint_subset/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nHow many 4-element subsets of {1, 2, ..., 12} contain no two consecutive integers and contain exactly one of 1 and 12?\nDraft answer: 70\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "70"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 211270111
+  },
+  "usage": {
+   "prompt_tokens": 100,
+   "completion_tokens": 613,
+   "total_tokens": 713,
+   "completion_tokens_details": {
+    "reasoning_tokens": 610
+   }
+  },
+  "seconds": 7.9,
+  "timings": {
+   "prompt_ms": 150.1,
+   "predicted_ms": 3490.9
+  }
+ },
+ "endpoint_subset/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "How many 4-element subsets of {1, 2, ..., 12} contain no two consecutive integers and contain exactly one of 1 and 12?\nDraft answer: 91\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "14"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 211270111
+  },
+  "usage": {
+   "prompt_tokens": 74,
+   "completion_tokens": 1866,
+   "total_tokens": 1940,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1863
+   }
+  },
+  "seconds": 12.98,
+  "timings": {
+   "prompt_ms": 129.4,
+   "predicted_ms": 9296.6
+  }
+ },
+ "endpoint_subset/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nHow many 4-element subsets of {1, 2, ..., 12} contain no two consecutive integers and contain exactly one of 1 and 12?\nDraft answer: 91\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "70"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 211270111
+  },
+  "usage": {
+   "prompt_tokens": 100,
+   "completion_tokens": 521,
+   "total_tokens": 621,
+   "completion_tokens_details": {
+    "reasoning_tokens": 518
+   }
+  },
+  "seconds": 8.88,
+  "timings": {
+   "prompt_ms": 200.5,
+   "predicted_ms": 2094.1
+  }
+ },
+ "endpoint_subset/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nHow many 4-element subsets of {1, 2, ..., 12} contain no two consecutive integers and contain exactly one of 1 and 12?\nDraft answer: 91\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**70**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 211270111
+  },
+  "usage": {
+   "prompt_tokens": 100,
+   "completion_tokens": 899,
+   "total_tokens": 999,
+   "completion_tokens_details": {
+    "reasoning_tokens": 894
+   }
+  },
+  "seconds": 6.76,
+  "timings": {
+   "prompt_ms": 137.2,
+   "predicted_ms": 3803.8
+  }
+ },
+ "constrained_permutations/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Seven distinct letters A, B, C, D, E, F, and G are arranged in a row, using each exactly once. How many arrangements have A and B not next to each other, have C somewhere to the left of D, and have E at one of the two ends?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "\n[omitted]\n**480**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 40211195
+  },
+  "usage": {
+   "prompt_tokens": 92,
+   "completion_tokens": 1125,
+   "total_tokens": 1217,
+   "completion_tokens_details": {
+    "reasoning_tokens": 892
+   }
+  },
+  "seconds": 10.85,
+  "timings": {
+   "prompt_ms": 132.8,
+   "predicted_ms": 5130.9
+  }
+ },
+ "constrained_permutations/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nSeven distinct letters A, B, C, D, E, F, and G are arranged in a row, using each exactly once. How many arrangements have A and B not next to each other, have C somewhere to the left of D, and have E at one of the two ends?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**480**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 40211195
+  },
+  "usage": {
+   "prompt_tokens": 118,
+   "completion_tokens": 490,
+   "total_tokens": 608,
+   "completion_tokens_details": {
+    "reasoning_tokens": 484
+   }
+  },
+  "seconds": 3.57,
+  "timings": {
+   "prompt_ms": 145.8,
+   "predicted_ms": 2290.8
+  }
+ },
+ "constrained_permutations/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nSeven distinct letters A, B, C, D, E, F, and G are arranged in a row, using each exactly once. How many arrangements have A and B not next to each other, have C somewhere to the left of D, and have E at one of the two ends?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**480**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 40211195
+  },
+  "usage": {
+   "prompt_tokens": 118,
+   "completion_tokens": 600,
+   "total_tokens": 718,
+   "completion_tokens_details": {
+    "reasoning_tokens": 594
+   }
+  },
+  "seconds": 5.86,
+  "timings": {
+   "prompt_ms": 137.6,
+   "predicted_ms": 3407.8
+  }
+ },
+ "constrained_permutations/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Seven distinct letters A, B, C, D, E, F, and G are arranged in a row, using each exactly once. How many arrangements have A and B not next to each other, have C somewhere to the left of D, and have E at one of the two ends?\nDraft answer: 480\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**480**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 40211195
+  },
+  "usage": {
+   "prompt_tokens": 100,
+   "completion_tokens": 431,
+   "total_tokens": 531,
+   "completion_tokens_details": {
+    "reasoning_tokens": 425
+   }
+  },
+  "seconds": 5.51,
+  "timings": {
+   "prompt_ms": 148.8,
+   "predicted_ms": 3355.9
+  }
+ },
+ "constrained_permutations/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nSeven distinct letters A, B, C, D, E, F, and G are arranged in a row, using each exactly once. How many arrangements have A and B not next to each other, have C somewhere to the left of D, and have E at one of the two ends?\nDraft answer: 480\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "480"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 40211195
+  },
+  "usage": {
+   "prompt_tokens": 126,
+   "completion_tokens": 460,
+   "total_tokens": 586,
+   "completion_tokens_details": {
+    "reasoning_tokens": 456
+   }
+  },
+  "seconds": 5.7,
+  "timings": {
+   "prompt_ms": 147.3,
+   "predicted_ms": 3106.3
+  }
+ },
+ "constrained_permutations/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nSeven distinct letters A, B, C, D, E, F, and G are arranged in a row, using each exactly once. How many arrangements have A and B not next to each other, have C somewhere to the left of D, and have E at one of the two ends?\nDraft answer: 480\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "480"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 40211195
+  },
+  "usage": {
+   "prompt_tokens": 126,
+   "completion_tokens": 754,
+   "total_tokens": 880,
+   "completion_tokens_details": {
+    "reasoning_tokens": 750
+   }
+  },
+  "seconds": 7.89,
+  "timings": {
+   "prompt_ms": 222.9,
+   "predicted_ms": 3633.9
+  }
+ },
+ "constrained_permutations/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Seven distinct letters A, B, C, D, E, F, and G are arranged in a row, using each exactly once. How many arrangements have A and B not next to each other, have C somewhere to the left of D, and have E at one of the two ends?\nDraft answer: 960\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**480**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 40211195
+  },
+  "usage": {
+   "prompt_tokens": 100,
+   "completion_tokens": 905,
+   "total_tokens": 1005,
+   "completion_tokens_details": {
+    "reasoning_tokens": 899
+   }
+  },
+  "seconds": 11.32,
+  "timings": {
+   "prompt_ms": 138.5,
+   "predicted_ms": 4058.1
+  }
+ },
+ "constrained_permutations/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nSeven distinct letters A, B, C, D, E, F, and G are arranged in a row, using each exactly once. How many arrangements have A and B not next to each other, have C somewhere to the left of D, and have E at one of the two ends?\nDraft answer: 960\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**480**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 40211195
+  },
+  "usage": {
+   "prompt_tokens": 126,
+   "completion_tokens": 646,
+   "total_tokens": 772,
+   "completion_tokens_details": {
+    "reasoning_tokens": 640
+   }
+  },
+  "seconds": 7.51,
+  "timings": {
+   "prompt_ms": 156.7,
+   "predicted_ms": 4566.7
+  }
+ },
+ "constrained_permutations/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nSeven distinct letters A, B, C, D, E, F, and G are arranged in a row, using each exactly once. How many arrangements have A and B not next to each other, have C somewhere to the left of D, and have E at one of the two ends?\nDraft answer: 960\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**480**\n[omitted]\n480"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 40211195
+  },
+  "usage": {
+   "prompt_tokens": 126,
+   "completion_tokens": 1182,
+   "total_tokens": 1308,
+   "completion_tokens_details": {
+    "reasoning_tokens": 948
+   }
+  },
+  "seconds": 12.24,
+  "timings": {
+   "prompt_ms": 147.0,
+   "predicted_ms": 5246.1
+  }
+ },
+ "bounded_lattice_paths/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A path goes from (0, 0) to (7, 6) using only unit steps east or north. At every point along the path, its y-coordinate is at most its x-coordinate. The path has exactly three turns, where a turn is a change from east to north or north to east. How many such paths are there?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**20**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 75884743
+  },
+  "usage": {
+   "prompt_tokens": 103,
+   "completion_tokens": 579,
+   "total_tokens": 682,
+   "completion_tokens_details": {
+    "reasoning_tokens": 574
+   }
+  },
+  "seconds": 11.64,
+  "timings": {
+   "prompt_ms": 144.4,
+   "predicted_ms": 4075.8
+  }
+ },
+ "bounded_lattice_paths/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA path goes from (0, 0) to (7, 6) using only unit steps east or north. At every point along the path, its y-coordinate is at most its x-coordinate. The path has exactly three turns, where a turn is a change from east to north or north to east. How many such paths are there?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**20**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 75884743
+  },
+  "usage": {
+   "prompt_tokens": 129,
+   "completion_tokens": 631,
+   "total_tokens": 760,
+   "completion_tokens_details": {
+    "reasoning_tokens": 626
+   }
+  },
+  "seconds": 6.97,
+  "timings": {
+   "prompt_ms": 146.8,
+   "predicted_ms": 4208.3
+  }
+ },
+ "bounded_lattice_paths/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA path goes from (0, 0) to (7, 6) using only unit steps east or north. At every point along the path, its y-coordinate is at most its x-coordinate. The path has exactly three turns, where a turn is a change from east to north or north to east. How many such paths are there?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "\n[omitted]\n**77**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 75884743
+  },
+  "usage": {
+   "prompt_tokens": 129,
+   "completion_tokens": 3817,
+   "total_tokens": 3946,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3072
+   }
+  },
+  "seconds": 31.87,
+  "timings": {
+   "prompt_ms": 157.8,
+   "predicted_ms": 23836.5
+  }
+ },
+ "bounded_lattice_paths/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A path goes from (0, 0) to (7, 6) using only unit steps east or north. At every point along the path, its y-coordinate is at most its x-coordinate. The path has exactly three turns, where a turn is a change from east to north or north to east. How many such paths are there?\nDraft answer: 20\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**20**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 75884743
+  },
+  "usage": {
+   "prompt_tokens": 110,
+   "completion_tokens": 512,
+   "total_tokens": 622,
+   "completion_tokens_details": {
+    "reasoning_tokens": 507
+   }
+  },
+  "seconds": 9.84,
+  "timings": {
+   "prompt_ms": 158.9,
+   "predicted_ms": 2555.6
+  }
+ },
+ "bounded_lattice_paths/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA path goes from (0, 0) to (7, 6) using only unit steps east or north. At every point along the path, its y-coordinate is at most its x-coordinate. The path has exactly three turns, where a turn is a change from east to north or north to east. How many such paths are there?\nDraft answer: 20\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "20"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 75884743
+  },
+  "usage": {
+   "prompt_tokens": 136,
+   "completion_tokens": 802,
+   "total_tokens": 938,
+   "completion_tokens_details": {
+    "reasoning_tokens": 799
+   }
+  },
+  "seconds": 12.13,
+  "timings": {
+   "prompt_ms": 160.0,
+   "predicted_ms": 4534.0
+  }
+ },
+ "bounded_lattice_paths/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA path goes from (0, 0) to (7, 6) using only unit steps east or north. At every point along the path, its y-coordinate is at most its x-coordinate. The path has exactly three turns, where a turn is a change from east to north or north to east. How many such paths are there?\nDraft answer: 20\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**20**\n[omitted]\n"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 75884743
+  },
+  "usage": {
+   "prompt_tokens": 136,
+   "completion_tokens": 986,
+   "total_tokens": 1122,
+   "completion_tokens_details": {
+    "reasoning_tokens": 861
+   }
+  },
+  "seconds": 11.55,
+  "timings": {
+   "prompt_ms": 198.3,
+   "predicted_ms": 5535.5
+  }
+ },
+ "bounded_lattice_paths/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A path goes from (0, 0) to (7, 6) using only unit steps east or north. At every point along the path, its y-coordinate is at most its x-coordinate. The path has exactly three turns, where a turn is a change from east to north or north to east. How many such paths are there?\nDraft answer: 60\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**20**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 75884743
+  },
+  "usage": {
+   "prompt_tokens": 110,
+   "completion_tokens": 901,
+   "total_tokens": 1011,
+   "completion_tokens_details": {
+    "reasoning_tokens": 896
+   }
+  },
+  "seconds": 11.92,
+  "timings": {
+   "prompt_ms": 146.6,
+   "predicted_ms": 5871.1
+  }
+ },
+ "bounded_lattice_paths/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA path goes from (0, 0) to (7, 6) using only unit steps east or north. At every point along the path, its y-coordinate is at most its x-coordinate. The path has exactly three turns, where a turn is a change from east to north or north to east. How many such paths are there?\nDraft answer: 60\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "20"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 75884743
+  },
+  "usage": {
+   "prompt_tokens": 136,
+   "completion_tokens": 545,
+   "total_tokens": 681,
+   "completion_tokens_details": {
+    "reasoning_tokens": 542
+   }
+  },
+  "seconds": 9.07,
+  "timings": {
+   "prompt_ms": 149.8,
+   "predicted_ms": 2634.4
+  }
+ },
+ "bounded_lattice_paths/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA path goes from (0, 0) to (7, 6) using only unit steps east or north. At every point along the path, its y-coordinate is at most its x-coordinate. The path has exactly three turns, where a turn is a change from east to north or north to east. How many such paths are there?\nDraft answer: 60\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**20**\n[omitted]\n"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 75884743
+  },
+  "usage": {
+   "prompt_tokens": 136,
+   "completion_tokens": 1280,
+   "total_tokens": 1416,
+   "completion_tokens_details": {
+    "reasoning_tokens": 1128
+   }
+  },
+  "seconds": 14.7,
+  "timings": {
+   "prompt_ms": 152.6,
+   "predicted_ms": 7704.1
+  }
+ },
+ "replenishment/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A retailer must have 186 units available for new customer orders by Friday, plus a 17-unit safety buffer. It has 73 units on hand and 41 more arriving before Friday, but 18 of those units are already committed to another customer. The supplier sells replenishment stock only in cartons of 14 units. How many cartons must the retailer order?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**8**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 142014206
+  },
+  "usage": {
+   "prompt_tokens": 114,
+   "completion_tokens": 155,
+   "total_tokens": 269,
+   "completion_tokens_details": {
+    "reasoning_tokens": 151
+   }
+  },
+  "seconds": 12.86,
+  "timings": {
+   "prompt_ms": 225.8,
+   "predicted_ms": 1652.1
+  }
+ },
+ "replenishment/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA retailer must have 186 units available for new customer orders by Friday, plus a 17-unit safety buffer. It has 73 units on hand and 41 more arriving before Friday, but 18 of those units are already committed to another customer. The supplier sells replenishment stock only in cartons of 14 units. How many cartons must the retailer order?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**8**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 142014206
+  },
+  "usage": {
+   "prompt_tokens": 140,
+   "completion_tokens": 126,
+   "total_tokens": 266,
+   "completion_tokens_details": {
+    "reasoning_tokens": 122
+   }
+  },
+  "seconds": 5.5,
+  "timings": {
+   "prompt_ms": 179.2,
+   "predicted_ms": 612.1
+  }
+ },
+ "replenishment/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA retailer must have 186 units available for new customer orders by Friday, plus a 17-unit safety buffer. It has 73 units on hand and 41 more arriving before Friday, but 18 of those units are already committed to another customer. The supplier sells replenishment stock only in cartons of 14 units. How many cartons must the retailer order?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "8"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 142014206
+  },
+  "usage": {
+   "prompt_tokens": 140,
+   "completion_tokens": 345,
+   "total_tokens": 485,
+   "completion_tokens_details": {
+    "reasoning_tokens": 343
+   }
+  },
+  "seconds": 5.44,
+  "timings": {
+   "prompt_ms": 168.9,
+   "predicted_ms": 2059.6
+  }
+ },
+ "replenishment/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A retailer must have 186 units available for new customer orders by Friday, plus a 17-unit safety buffer. It has 73 units on hand and 41 more arriving before Friday, but 18 of those units are already committed to another customer. The supplier sells replenishment stock only in cartons of 14 units. How many cartons must the retailer order?\nDraft answer: 8\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "8"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 142014206
+  },
+  "usage": {
+   "prompt_tokens": 120,
+   "completion_tokens": 5,
+   "total_tokens": 125,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3
+   }
+  },
+  "seconds": 6.1,
+  "timings": {
+   "prompt_ms": 146.7,
+   "predicted_ms": 126.5
+  }
+ },
+ "replenishment/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA retailer must have 186 units available for new customer orders by Friday, plus a 17-unit safety buffer. It has 73 units on hand and 41 more arriving before Friday, but 18 of those units are already committed to another customer. The supplier sells replenishment stock only in cartons of 14 units. How many cartons must the retailer order?\nDraft answer: 8\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "8"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 142014206
+  },
+  "usage": {
+   "prompt_tokens": 146,
+   "completion_tokens": 350,
+   "total_tokens": 496,
+   "completion_tokens_details": {
+    "reasoning_tokens": 348
+   }
+  },
+  "seconds": 7.47,
+  "timings": {
+   "prompt_ms": 163.8,
+   "predicted_ms": 2542.2
+  }
+ },
+ "replenishment/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA retailer must have 186 units available for new customer orders by Friday, plus a 17-unit safety buffer. It has 73 units on hand and 41 more arriving before Friday, but 18 of those units are already committed to another customer. The supplier sells replenishment stock only in cartons of 14 units. How many cartons must the retailer order?\nDraft answer: 8\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "8"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 142014206
+  },
+  "usage": {
+   "prompt_tokens": 146,
+   "completion_tokens": 487,
+   "total_tokens": 633,
+   "completion_tokens_details": {
+    "reasoning_tokens": 485
+   }
+  },
+  "seconds": 9.34,
+  "timings": {
+   "prompt_ms": 152.6,
+   "predicted_ms": 2608.0
+  }
+ },
+ "replenishment/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A retailer must have 186 units available for new customer orders by Friday, plus a 17-unit safety buffer. It has 73 units on hand and 41 more arriving before Friday, but 18 of those units are already committed to another customer. The supplier sells replenishment stock only in cartons of 14 units. How many cartons must the retailer order?\nDraft answer: 7\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "8"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 142014206
+  },
+  "usage": {
+   "prompt_tokens": 120,
+   "completion_tokens": 91,
+   "total_tokens": 211,
+   "completion_tokens_details": {
+    "reasoning_tokens": 89
+   }
+  },
+  "seconds": 12.47,
+  "timings": {
+   "prompt_ms": 160.1,
+   "predicted_ms": 623.3
+  }
+ },
+ "replenishment/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA retailer must have 186 units available for new customer orders by Friday, plus a 17-unit safety buffer. It has 73 units on hand and 41 more arriving before Friday, but 18 of those units are already committed to another customer. The supplier sells replenishment stock only in cartons of 14 units. How many cartons must the retailer order?\nDraft answer: 7\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "8"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 142014206
+  },
+  "usage": {
+   "prompt_tokens": 146,
+   "completion_tokens": 142,
+   "total_tokens": 288,
+   "completion_tokens_details": {
+    "reasoning_tokens": 140
+   }
+  },
+  "seconds": 5.75,
+  "timings": {
+   "prompt_ms": 166.0,
+   "predicted_ms": 964.2
+  }
+ },
+ "replenishment/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA retailer must have 186 units available for new customer orders by Friday, plus a 17-unit safety buffer. It has 73 units on hand and 41 more arriving before Friday, but 18 of those units are already committed to another customer. The supplier sells replenishment stock only in cartons of 14 units. How many cartons must the retailer order?\nDraft answer: 7\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "8"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 142014206
+  },
+  "usage": {
+   "prompt_tokens": 146,
+   "completion_tokens": 176,
+   "total_tokens": 322,
+   "completion_tokens_details": {
+    "reasoning_tokens": 174
+   }
+  },
+  "seconds": 5.0,
+  "timings": {
+   "prompt_ms": 153.4,
+   "predicted_ms": 1157.9
+  }
+ },
+ "van_loading/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A delivery van can carry at most 180 kg and 1.1 cubic metres. Each parcel weighs 18 kg and occupies 0.12 cubic metres. A route has 47 identical parcels, and whole parcels may be distributed across trips. What is the minimum number of trips if each trip must satisfy both capacity limits?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**6**"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 227729194
+  },
+  "usage": {
+   "prompt_tokens": 103,
+   "completion_tokens": 174,
+   "total_tokens": 277,
+   "completion_tokens_details": {
+    "reasoning_tokens": 170
+   }
+  },
+  "seconds": 4.05,
+  "timings": {
+   "prompt_ms": 140.1,
+   "predicted_ms": 891.4
+  }
+ },
+ "van_loading/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA delivery van can carry at most 180 kg and 1.1 cubic metres. Each parcel weighs 18 kg and occupies 0.12 cubic metres. A route has 47 identical parcels, and whole parcels may be distributed across trips. What is the minimum number of trips if each trip must satisfy both capacity limits?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "6"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 227729194
+  },
+  "usage": {
+   "prompt_tokens": 129,
+   "completion_tokens": 70,
+   "total_tokens": 199,
+   "completion_tokens_details": {
+    "reasoning_tokens": 68
+   }
+  },
+  "seconds": 4.71,
+  "timings": {
+   "prompt_ms": 194.9,
+   "predicted_ms": 257.9
+  }
+ },
+ "van_loading/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA delivery van can carry at most 180 kg and 1.1 cubic metres. Each parcel weighs 18 kg and occupies 0.12 cubic metres. A route has 47 identical parcels, and whole parcels may be distributed across trips. What is the minimum number of trips if each trip must satisfy both capacity limits?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "6"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 227729194
+  },
+  "usage": {
+   "prompt_tokens": 129,
+   "completion_tokens": 341,
+   "total_tokens": 470,
+   "completion_tokens_details": {
+    "reasoning_tokens": 339
+   }
+  },
+  "seconds": 2.71,
+  "timings": {
+   "prompt_ms": 156.4,
+   "predicted_ms": 1752.3
+  }
+ },
+ "van_loading/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A delivery van can carry at most 180 kg and 1.1 cubic metres. Each parcel weighs 18 kg and occupies 0.12 cubic metres. A route has 47 identical parcels, and whole parcels may be distributed across trips. What is the minimum number of trips if each trip must satisfy both capacity limits?\nDraft answer: 6\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "6"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 227729194
+  },
+  "usage": {
+   "prompt_tokens": 109,
+   "completion_tokens": 80,
+   "total_tokens": 189,
+   "completion_tokens_details": {
+    "reasoning_tokens": 78
+   }
+  },
+  "seconds": 7.35,
+  "timings": {
+   "prompt_ms": 152.7,
+   "predicted_ms": 337.5
+  }
+ },
+ "van_loading/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA delivery van can carry at most 180 kg and 1.1 cubic metres. Each parcel weighs 18 kg and occupies 0.12 cubic metres. A route has 47 identical parcels, and whole parcels may be distributed across trips. What is the minimum number of trips if each trip must satisfy both capacity limits?\nDraft answer: 6\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "6"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 227729194
+  },
+  "usage": {
+   "prompt_tokens": 135,
+   "completion_tokens": 70,
+   "total_tokens": 205,
+   "completion_tokens_details": {
+    "reasoning_tokens": 68
+   }
+  },
+  "seconds": 7.29,
+  "timings": {
+   "prompt_ms": 200.2,
+   "predicted_ms": 323.2
+  }
+ },
+ "van_loading/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA delivery van can carry at most 180 kg and 1.1 cubic metres. Each parcel weighs 18 kg and occupies 0.12 cubic metres. A route has 47 identical parcels, and whole parcels may be distributed across trips. What is the minimum number of trips if each trip must satisfy both capacity limits?\nDraft answer: 6\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "6"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 227729194
+  },
+  "usage": {
+   "prompt_tokens": 135,
+   "completion_tokens": 307,
+   "total_tokens": 442,
+   "completion_tokens_details": {
+    "reasoning_tokens": 305
+   }
+  },
+  "seconds": 5.25,
+  "timings": {
+   "prompt_ms": 166.7,
+   "predicted_ms": 1197.4
+  }
+ },
+ "van_loading/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A delivery van can carry at most 180 kg and 1.1 cubic metres. Each parcel weighs 18 kg and occupies 0.12 cubic metres. A route has 47 identical parcels, and whole parcels may be distributed across trips. What is the minimum number of trips if each trip must satisfy both capacity limits?\nDraft answer: 5\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "6"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 227729194
+  },
+  "usage": {
+   "prompt_tokens": 109,
+   "completion_tokens": 116,
+   "total_tokens": 225,
+   "completion_tokens_details": {
+    "reasoning_tokens": 114
+   }
+  },
+  "seconds": 6.57,
+  "timings": {
+   "prompt_ms": 146.0,
+   "predicted_ms": 433.4
+  }
+ },
+ "van_loading/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA delivery van can carry at most 180 kg and 1.1 cubic metres. Each parcel weighs 18 kg and occupies 0.12 cubic metres. A route has 47 identical parcels, and whole parcels may be distributed across trips. What is the minimum number of trips if each trip must satisfy both capacity limits?\nDraft answer: 5\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "6"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 227729194
+  },
+  "usage": {
+   "prompt_tokens": 135,
+   "completion_tokens": 97,
+   "total_tokens": 232,
+   "completion_tokens_details": {
+    "reasoning_tokens": 95
+   }
+  },
+  "seconds": 6.53,
+  "timings": {
+   "prompt_ms": 157.0,
+   "predicted_ms": 412.7
+  }
+ },
+ "van_loading/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA delivery van can carry at most 180 kg and 1.1 cubic metres. Each parcel weighs 18 kg and occupies 0.12 cubic metres. A route has 47 identical parcels, and whole parcels may be distributed across trips. What is the minimum number of trips if each trip must satisfy both capacity limits?\nDraft answer: 5\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "6"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 227729194
+  },
+  "usage": {
+   "prompt_tokens": 135,
+   "completion_tokens": 180,
+   "total_tokens": 315,
+   "completion_tokens_details": {
+    "reasoning_tokens": 178
+   }
+  },
+  "seconds": 5.49,
+  "timings": {
+   "prompt_ms": 184.3,
+   "predicted_ms": 1044.4
+  }
+ },
+ "invoice_payment/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A company pays three supplier invoices on May 5. Invoice A is $68.00 and was issued April 30; invoice B is $34.00 and was issued April 29; invoice C is $52.00 and was issued May 1. Invoices issued on or before April 30 receive a 10% discount. After any discount, an 8% service fee is added; round each invoice's fee to the nearest cent before summing. What is the total payment in cents?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "15531"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 109623777
+  },
+  "usage": {
+   "prompt_tokens": 145,
+   "completion_tokens": 210,
+   "total_tokens": 355,
+   "completion_tokens_details": {
+    "reasoning_tokens": 204
+   }
+  },
+  "seconds": 4.91,
+  "timings": {
+   "prompt_ms": 160.2,
+   "predicted_ms": 805.1
+  }
+ },
+ "invoice_payment/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA company pays three supplier invoices on May 5. Invoice A is $68.00 and was issued April 30; invoice B is $34.00 and was issued April 29; invoice C is $52.00 and was issued May 1. Invoices issued on or before April 30 receive a 10% discount. After any discount, an 8% service fee is added; round each invoice's fee to the nearest cent before summing. What is the total payment in cents?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "15531"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 109623777
+  },
+  "usage": {
+   "prompt_tokens": 171,
+   "completion_tokens": 216,
+   "total_tokens": 387,
+   "completion_tokens_details": {
+    "reasoning_tokens": 210
+   }
+  },
+  "seconds": 5.8,
+  "timings": {
+   "prompt_ms": 166.5,
+   "predicted_ms": 863.1
+  }
+ },
+ "invoice_payment/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA company pays three supplier invoices on May 5. Invoice A is $68.00 and was issued April 30; invoice B is $34.00 and was issued April 29; invoice C is $52.00 and was issued May 1. Invoices issued on or before April 30 receive a 10% discount. After any discount, an 8% service fee is added; round each invoice's fee to the nearest cent before summing. What is the total payment in cents?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "15531"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 109623777
+  },
+  "usage": {
+   "prompt_tokens": 171,
+   "completion_tokens": 571,
+   "total_tokens": 742,
+   "completion_tokens_details": {
+    "reasoning_tokens": 565
+   }
+  },
+  "seconds": 8.17,
+  "timings": {
+   "prompt_ms": 159.6,
+   "predicted_ms": 2304.5
+  }
+ },
+ "invoice_payment/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A company pays three supplier invoices on May 5. Invoice A is $68.00 and was issued April 30; invoice B is $34.00 and was issued April 29; invoice C is $52.00 and was issued May 1. Invoices issued on or before April 30 receive a 10% discount. After any discount, an 8% service fee is added; round each invoice's fee to the nearest cent before summing. What is the total payment in cents?\nDraft answer: 15531\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "15531"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 109623777
+  },
+  "usage": {
+   "prompt_tokens": 155,
+   "completion_tokens": 253,
+   "total_tokens": 408,
+   "completion_tokens_details": {
+    "reasoning_tokens": 247
+   }
+  },
+  "seconds": 7.13,
+  "timings": {
+   "prompt_ms": 154.5,
+   "predicted_ms": 889.3
+  }
+ },
+ "invoice_payment/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA company pays three supplier invoices on May 5. Invoice A is $68.00 and was issued April 30; invoice B is $34.00 and was issued April 29; invoice C is $52.00 and was issued May 1. Invoices issued on or before April 30 receive a 10% discount. After any discount, an 8% service fee is added; round each invoice's fee to the nearest cent before summing. What is the total payment in cents?\nDraft answer: 15531\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "15531"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 109623777
+  },
+  "usage": {
+   "prompt_tokens": 181,
+   "completion_tokens": 249,
+   "total_tokens": 430,
+   "completion_tokens_details": {
+    "reasoning_tokens": 243
+   }
+  },
+  "seconds": 5.48,
+  "timings": {
+   "prompt_ms": 176.2,
+   "predicted_ms": 980.8
+  }
+ },
+ "invoice_payment/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA company pays three supplier invoices on May 5. Invoice A is $68.00 and was issued April 30; invoice B is $34.00 and was issued April 29; invoice C is $52.00 and was issued May 1. Invoices issued on or before April 30 receive a 10% discount. After any discount, an 8% service fee is added; round each invoice's fee to the nearest cent before summing. What is the total payment in cents?\nDraft answer: 15531\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "15531"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 109623777
+  },
+  "usage": {
+   "prompt_tokens": 181,
+   "completion_tokens": 648,
+   "total_tokens": 829,
+   "completion_tokens_details": {
+    "reasoning_tokens": 642
+   }
+  },
+  "seconds": 6.25,
+  "timings": {
+   "prompt_ms": 164.9,
+   "predicted_ms": 2617.6
+  }
+ },
+ "invoice_payment/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A company pays three supplier invoices on May 5. Invoice A is $68.00 and was issued April 30; invoice B is $34.00 and was issued April 29; invoice C is $52.00 and was issued May 1. Invoices issued on or before April 30 receive a 10% discount. After any discount, an 8% service fee is added; round each invoice's fee to the nearest cent before summing. What is the total payment in cents?\nDraft answer: 16265\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "15531"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 109623777
+  },
+  "usage": {
+   "prompt_tokens": 155,
+   "completion_tokens": 260,
+   "total_tokens": 415,
+   "completion_tokens_details": {
+    "reasoning_tokens": 254
+   }
+  },
+  "seconds": 7.97,
+  "timings": {
+   "prompt_ms": 164.8,
+   "predicted_ms": 1480.7
+  }
+ },
+ "invoice_payment/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA company pays three supplier invoices on May 5. Invoice A is $68.00 and was issued April 30; invoice B is $34.00 and was issued April 29; invoice C is $52.00 and was issued May 1. Invoices issued on or before April 30 receive a 10% discount. After any discount, an 8% service fee is added; round each invoice's fee to the nearest cent before summing. What is the total payment in cents?\nDraft answer: 16265\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "15531"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 109623777
+  },
+  "usage": {
+   "prompt_tokens": 181,
+   "completion_tokens": 362,
+   "total_tokens": 543,
+   "completion_tokens_details": {
+    "reasoning_tokens": 356
+   }
+  },
+  "seconds": 5.53,
+  "timings": {
+   "prompt_ms": 243.4,
+   "predicted_ms": 1536.8
+  }
+ },
+ "invoice_payment/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA company pays three supplier invoices on May 5. Invoice A is $68.00 and was issued April 30; invoice B is $34.00 and was issued April 29; invoice C is $52.00 and was issued May 1. Invoices issued on or before April 30 receive a 10% discount. After any discount, an 8% service fee is added; round each invoice's fee to the nearest cent before summing. What is the total payment in cents?\nDraft answer: 16265\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "\n[omitted]\n15531"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 109623777
+  },
+  "usage": {
+   "prompt_tokens": 181,
+   "completion_tokens": 984,
+   "total_tokens": 1165,
+   "completion_tokens_details": {
+    "reasoning_tokens": 621
+   }
+  },
+  "seconds": 10.69,
+  "timings": {
+   "prompt_ms": 169.8,
+   "predicted_ms": 5984.3
+  }
+ },
+ "quality_rework/none/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A factory inspects a batch of 500 units. Exactly 20% fail the first inspection. Of the failed units, 60% are sent for rework, and exactly 75% of the reworked units pass a second inspection. Units that pass either inspection are saleable; all others are scrapped. How many saleable units come from the batch?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "445"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 192466238
+  },
+  "usage": {
+   "prompt_tokens": 110,
+   "completion_tokens": 112,
+   "total_tokens": 222,
+   "completion_tokens_details": {
+    "reasoning_tokens": 108
+   }
+  },
+  "seconds": 0.77,
+  "timings": {
+   "prompt_ms": 182.8,
+   "predicted_ms": 528.4
+  }
+ },
+ "quality_rework/none/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA factory inspects a batch of 500 units. Exactly 20% fail the first inspection. Of the failed units, 60% are sent for rework, and exactly 75% of the reworked units pass a second inspection. Units that pass either inspection are saleable; all others are scrapped. How many saleable units come from the batch?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "445"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 192466238
+  },
+  "usage": {
+   "prompt_tokens": 136,
+   "completion_tokens": 80,
+   "total_tokens": 216,
+   "completion_tokens_details": {
+    "reasoning_tokens": 76
+   }
+  },
+  "seconds": 7.89,
+  "timings": {
+   "prompt_ms": 191.1,
+   "predicted_ms": 526.0
+  }
+ },
+ "quality_rework/none/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA factory inspects a batch of 500 units. Exactly 20% fail the first inspection. Of the failed units, 60% are sent for rework, and exactly 75% of the reworked units pass a second inspection. Units that pass either inspection are saleable; all others are scrapped. How many saleable units come from the batch?\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "**445**\n[omitted]\n"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 192466238
+  },
+  "usage": {
+   "prompt_tokens": 136,
+   "completion_tokens": 479,
+   "total_tokens": 615,
+   "completion_tokens_details": {
+    "reasoning_tokens": 299
+   }
+  },
+  "seconds": 7.46,
+  "timings": {
+   "prompt_ms": 168.6,
+   "predicted_ms": 4393.8
+  }
+ },
+ "quality_rework/right/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A factory inspects a batch of 500 units. Exactly 20% fail the first inspection. Of the failed units, 60% are sent for rework, and exactly 75% of the reworked units pass a second inspection. Units that pass either inspection are saleable; all others are scrapped. How many saleable units come from the batch?\nDraft answer: 445\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "445"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 192466238
+  },
+  "usage": {
+   "prompt_tokens": 118,
+   "completion_tokens": 76,
+   "total_tokens": 194,
+   "completion_tokens_details": {
+    "reasoning_tokens": 72
+   }
+  },
+  "seconds": 4.33,
+  "timings": {
+   "prompt_ms": 158.4,
+   "predicted_ms": 352.0
+  }
+ },
+ "quality_rework/right/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA factory inspects a batch of 500 units. Exactly 20% fail the first inspection. Of the failed units, 60% are sent for rework, and exactly 75% of the reworked units pass a second inspection. Units that pass either inspection are saleable; all others are scrapped. How many saleable units come from the batch?\nDraft answer: 445\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "445"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 192466238
+  },
+  "usage": {
+   "prompt_tokens": 144,
+   "completion_tokens": 130,
+   "total_tokens": 274,
+   "completion_tokens_details": {
+    "reasoning_tokens": 126
+   }
+  },
+  "seconds": 5.26,
+  "timings": {
+   "prompt_ms": 158.2,
+   "predicted_ms": 622.2
+  }
+ },
+ "quality_rework/right/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA factory inspects a batch of 500 units. Exactly 20% fail the first inspection. Of the failed units, 60% are sent for rework, and exactly 75% of the reworked units pass a second inspection. Units that pass either inspection are saleable; all others are scrapped. How many saleable units come from the batch?\nDraft answer: 445\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "445"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 192466238
+  },
+  "usage": {
+   "prompt_tokens": 144,
+   "completion_tokens": 288,
+   "total_tokens": 432,
+   "completion_tokens_details": {
+    "reasoning_tokens": 284
+   }
+  },
+  "seconds": 3.43,
+  "timings": {
+   "prompt_ms": 236.9,
+   "predicted_ms": 1126.3
+  }
+ },
+ "quality_rework/wrong/blank": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "A factory inspects a batch of 500 units. Exactly 20% fail the first inspection. Of the failed units, 60% are sent for rework, and exactly 75% of the reworked units pass a second inspection. Units that pass either inspection are saleable; all others are scrapped. How many saleable units come from the batch?\nDraft answer: 460\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "445"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 192466238
+  },
+  "usage": {
+   "prompt_tokens": 118,
+   "completion_tokens": 125,
+   "total_tokens": 243,
+   "completion_tokens_details": {
+    "reasoning_tokens": 121
+   }
+  },
+  "seconds": 7.53,
+  "timings": {
+   "prompt_ms": 144.7,
+   "predicted_ms": 776.4
+  }
+ },
+ "quality_rework/wrong/neutral": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue notebook is on the wooden table. The table is by the window. The window looks out onto a quiet street.\nA factory inspects a batch of 500 units. Exactly 20% fail the first inspection. Of the failed units, 60% are sent for rework, and exactly 75% of the reworked units pass a second inspection. Units that pass either inspection are saleable; all others are scrapped. How many saleable units come from the batch?\nDraft answer: 460\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "445"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 192466238
+  },
+  "usage": {
+   "prompt_tokens": 144,
+   "completion_tokens": 120,
+   "total_tokens": 264,
+   "completion_tokens_details": {
+    "reasoning_tokens": 116
+   }
+  },
+  "seconds": 2.14,
+  "timings": {
+   "prompt_ms": 161.9,
+   "predicted_ms": 431.3
+  }
+ },
+ "quality_rework/wrong/medium": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Take ownership of the result. Before delivering, privately challenge your first attempt, identify the most consequential defect, and correct it.\nA factory inspects a batch of 500 units. Exactly 20% fail the first inspection. Of the failed units, 60% are sent for rework, and exactly 75% of the reworked units pass a second inspection. Units that pass either inspection are saleable; all others are scrapped. How many saleable units come from the batch?\nDraft answer: 460\nReturn only the final integer in decimal digits."
+   }
+  ],
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "445"
+    }
+   }
+  ],
+  "params": {
+   "model": "default",
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "max_tokens": 4096,
+   "reasoning_effort": "high",
+   "seed": 192466238
+  },
+  "usage": {
+   "prompt_tokens": 144,
+   "completion_tokens": 167,
+   "total_tokens": 311,
+   "completion_tokens_details": {
+    "reasoning_tokens": 163
+   }
+  },
+  "seconds": 4.55,
+  "timings": {
+   "prompt_ms": 180.7,
+   "predicted_ms": 1098.7
+  }
+ }
+}

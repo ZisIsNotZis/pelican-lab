@@ -8,6 +8,7 @@ from pathlib import Path
 from collections import Counter
 
 import requests
+import harder6
 import ops6
 import pilot6
 from study5 import PREFIX
@@ -17,15 +18,17 @@ from evaluate4 import unfence
 
 ARMS = ('blank', 'neutral', 'medium')
 STATES = ('none', 'right', 'wrong')
-CASES = pilot6.CASES | ops6.CASES
-PUBLIC = Path('receipts6.json')
+SECOND = __name__ == '__main__' and '--second' in sys.argv
+BATCH = 'harder' if SECOND else 'pilot'
+CASES = harder6.CASES if SECOND else pilot6.CASES | ops6.CASES
+PUBLIC = Path('harder6.json' if SECOND else 'receipts6.json')
 
 
 def design():
     for key, (question, gold, foil, _) in CASES.items():
         assert type(gold) is type(foil) is int and min(gold, foil) >= 0
         assert gold != foil and len(str(gold)) == len(str(foil))
-        seed = int(hashlib.sha256(f'6/pilot/{key}'.encode()).hexdigest()[:7], 16)
+        seed = int(hashlib.sha256(f'6/{BATCH}/{key}'.encode()).hexdigest()[:7], 16)
         for state, draft in zip(STATES, (None, gold, foil)):
             hint = '' if draft is None else f'\nDraft answer: {draft}'
             for arm in ARMS:
@@ -43,7 +46,7 @@ def backend():
 
 def collect(job):
     name, seed, messages = job
-    d = Path('work6/pilot')/name
+    d = Path('work6')/BATCH/name
     d.mkdir(parents=True, exist_ok=True)
     p = d/'messages.json'
     if p.exists():
@@ -53,13 +56,40 @@ def collect(job):
     ask(d/'output.json', messages, seed, 'high', 4096)
 
 
+def edge(line):
+    m = re.fullmatch(r'(?:([0-9]+)|\*\*([0-9]+)\*\*)', line.strip())
+    return m.group(0) if m else ''
+
+
+def public_body(s):
+    # Keep only standalone integer lines at the two edges. Never export prose.
+    if not s.strip() or edge(s) or edge(unfence(s)):
+        return s
+    lines = s.strip().splitlines()
+    if len(lines) < 2:
+        return '[omitted]'
+    return edge(lines[0]) + '\n[omitted]\n' + edge(lines[-1])
+
+
+def diagnostic(s):
+    lines = s.strip().splitlines()
+    values = {edge(t).strip('*') for t in lines[:1]+lines[-1:] if edge(t)}
+    return values.pop() if len(values)==1 else ''
+
+
 def project():
     data = {}
     for name, _, messages in design():
-        d = Path('work6/pilot')/name
+        d = Path('work6')/BATCH/name
         assert json.loads((d/'messages.json').read_text()) == messages
         raw = json.loads((d/'output.json').read_text())
         data[name] = dict(messages=messages, **normalize_output(raw, name))
+        msg = data[name]['choices'][0]['message']
+        original = msg['content']
+        msg['content'] = public_body(original)
+        assert diagnostic(original) == diagnostic(msg['content'])
+        for test in (lambda x:x,unfence):
+            assert classify(test(original),'stop',0,1)==classify(test(msg['content']),'stop',0,1)
     return data
 
 
@@ -88,7 +118,9 @@ def score(data):
         assert u['total_tokens'] == u['prompt_tokens'] + u['completion_tokens']
         s = c['message']['content'] or ''
         raw, clean = [classify(t, c['finish_reason'], gold, foil) for t in (s, unfence(s))]
-        rows[key,state,arm] = dict(raw=raw, clean=clean, empty=not s.strip(),
+        rows[key,state,arm] = dict(raw=raw, clean=clean,
+            number=classify(diagnostic(s), c['finish_reason'], gold, foil),
+            bold=classify(edge(s).strip('*'), c['finish_reason'], gold, foil), empty=not s.strip(),
             prompt=u['prompt_tokens'], completion=u['completion_tokens'],
             reason=u['completion_tokens_details']['reasoning_tokens'], seconds=a['seconds'],
             service_ms=sum(a['timings'].values()), total=u['total_tokens'])
@@ -106,6 +138,11 @@ def report(rows):
                 base = [rows[k,state,'blank'] for k in CASES]
                 print('extra',set(x['prompt']-b['prompt'] for x,b in zip(g,base)),
                       'clean delta',Counter((x['clean']=='hit')-(b['clean']=='hit') for x,b in zip(g,base)))
+    for state in STATES:
+        for arm in ARMS:
+            g = [rows[k,state,arm] for k in CASES]
+            print(state,arm,'bold',sum(r['bold']=='hit' for r in g),
+                  'number',Counter(r['number'] for r in g))
     for k in CASES:
         print(k, *['/'.join(rows[k,s,a]['clean'] for s in STATES) for a in ARMS])
 
@@ -113,7 +150,8 @@ def report(rows):
 def smoke():
     pilot6.verify()
     ops6.verify()
-    assert len(CASES) == 8 and len(list(design())) == 72
+    assert len(CASES) == (6 if SECOND else 8) and len(list(design())) == 9*len(CASES)
+    assert diagnostic('**12**\ntext\n13') == '' and diagnostic('\n**12**\ntext') == '12'
     for s, finish, expected in [(' 023 ', 'stop','hit'),('24','stop','foil'),
             ('25','stop','other'),('23','length','unfinished'),('','stop','empty'),
             ('23.0','stop','format'),('Answer: 23','stop','format')]:
@@ -123,11 +161,11 @@ def smoke():
 
 if __name__ == '__main__':
     smoke()
-    mode = sys.argv[1] if len(sys.argv)>1 else 'audit'
+    mode = next((a for a in sys.argv[1:] if a!='--second'),'audit')
     if mode == 'run':
         backend()
         jobs = list(design())
-        random.Random(6031).shuffle(jobs)
+        random.Random(6032 if SECOND else 6031).shuffle(jobs)
         pool(collect,jobs)
         backend()
     elif mode == 'export':
