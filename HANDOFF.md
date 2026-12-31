@@ -1,12 +1,18 @@
 # Pelican Lab 复核入口
 
-[机制研究正在进行](THEORY.md)。前五轮的使用建议是阶段结论。第六轮已完成[候选与预算筛查](SIXTH.md)，尚未独立确认。
+从[行为理论与证据](THEORY.md)进入。第六轮从外部候选区分误改和修复。第七轮已完成预算独立检验。第八、九轮已完成排版假说的探索与复核。无待恢复的采集。当前发布包括以下跨任务资料。
 
-第五轮 18 道新题、72 份[回执](receipts5.json)见[对象任务报告](FIFTH.md)。第四轮 50 道题共 310 份回执，含换种子复测的 90 份。54 份写作交付均有匿名条目分和评语。结论和适用边界见 [研究报告](FOURTH.md)，预设与评分变更见 [跨任务方案](TRANSFER.md)。
+|轮次|题数与回执|入口|
+|---|---|---|
+|四|50 题，310 份，含同题复测和 54 份匿名写作评分|[预设及变更](TRANSFER.md)、[报告](FOURTH.md)、[去敏包](checkpoint.zip)|
+|五|18 题，72 份|[预设](DESIGN5.md)、[报告](FIFTH.md)、[回执](receipts5.json)|
+|六|14 题，162 份|[预设](DESIGN6.md)、[报告](SIXTH.md)、[首批](receipts6.json)、[难题](harder6.json)、[提高上限](wide6.json)|
+|七|40 题，800 份|[预设](DESIGN7.md)、[报告](SEVENTH.md)、[回执](receipts7.json)|
+|八、九|两批各 24 题，240 与 288 份|[首次预设](DESIGN8.md)、[复验预设](DESIGN9.md)、[报告](FORMAT.md)、[首次](receipts8.json)、[复验](receipts9.json)|
 
 ## 看图与逐题核对
 
-下载 [transfer.zip](transfer.zip)，完整解压后打开 dashboard.html 查看第五轮。点击“五域与绘画”进入 transfer.html。选择样本集、领域和判定口径，再选题对照原文。包内 transfer-data.json 保存各题正文、评分和用量。图片只用 PNG。所有模型输出均视为不可信输入。
+下载 [transfer.zip](transfer.zip)，完整解压后打开 dashboard.html 查看第五至九轮。点击“五域与绘画”进入 transfer.html。选择样本集、领域和判定口径，再选题对照原文。包内 transfer-data.json 保存各题正文、评分和用量。图片只用 PNG。所有模型输出均视为不可信输入。
 
 ## 离线重算
 
@@ -20,6 +26,11 @@ python3 study6.py
 python3 study6.py --second
 python3 study6.py --wide
 python3 compare6.py
+python3 study7.py
+python3 sensitivity7.py
+python3 study8.py
+python3 study9.py
+python3 audit_transfer.py
 python3 prepare4.py
 ```
 
@@ -35,4 +46,6 @@ env -u DISPLAY -u WAYLAND_DISPLAY node adopt4.cjs /path/to/dashboard.html
 
 checkpoint.zip 仅保留公开字段，不能恢复推理正文。不要将私有历史合并到公开分支，也不要镜像推送。新实验应独立存放，避免覆盖既有回执或把新任务混入冻结分母。
 
-第六轮三个命令分别对应首批、难题与提高上限。compare6.py 还需要第四轮解压数据。公开回执省略解释段落，保留足以重算原样、加粗和首尾数值的字段。服务预算标记单独保留。不要把本地 work6 加入版本控制。
+第六轮的三个 study6.py 命令分别对应首批、难题与提高上限。compare6.py 还需要第四轮解压数据。公开回执省略解释段落，保留足以重算原样、加粗和首尾数值的字段。服务预算标记单独保留。不要把本地 work6 加入版本控制。
+
+第七轮通过 study7.design() 重建完整用户消息，程序逐一比对输入摘要、种子和参数。主检验与重抽分开，sensitivity7.py 属事后分析。采集进程在 591 份完整回执后中断一次，四次未返回的用量未知。第八、九轮用相同数值评分代码。第六至九轮只发布可复算的数字行与格式标记，省略其他正文。audit_transfer.py 不调用服务，从公开数据核对总成本。运行上述命令不会恢复采集。历史上限与模型信息见各轮预设。

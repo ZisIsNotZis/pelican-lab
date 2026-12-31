@@ -12,6 +12,15 @@ for(const width of [1280,390]){
  await p.setViewportSize({width,height:900});p.setDefaultTimeout(5000);
  await p.goto(require('node:url').pathToFileURL(path.resolve(process.argv[2])).href);
  if(await p.locator('#verdict').count()){
+  assert.equal(await p.locator('#format8 .case8').count(),48);
+  assert.equal(await p.locator('#format8 .response8').count(),528);
+  await p.locator('#format8 > details > summary').first().click();
+  await p.locator('#format8 .case8 > summary').first().click();
+  assert.ok(await p.locator('#format8 .response8').first().isVisible());
+  assert.equal(await p.locator('#budget7 details').count(),40);
+  assert.equal(await p.locator('#budget7 td').count(),800);
+  await p.locator('#budget7 summary').first().click();
+  assert.ok(await p.locator('#budget7 details table').first().isVisible());
   assert.equal(await p.locator('#drafts details').count(),14);
   assert.equal(await p.locator('#drafts td').count(),162);
   await p.locator('#drafts summary').first().click();
