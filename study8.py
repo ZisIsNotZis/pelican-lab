@@ -29,9 +29,9 @@ def design():
     return jobs
 
 
-def collect(job):
+def collect(job, root="work8"):
     name,seed,text,*_=job
-    d=Path('work8')/name
+    d=Path(root)/name
     d.mkdir(parents=True,exist_ok=True)
     msg=[dict(role='user',content=text)]
     p=d/'messages.json'
@@ -42,10 +42,11 @@ def collect(job):
     ask(d/'output.json',msg,seed,'high',8192)
 
 
-def export():
+def export(jobs=None, root="work8"):
+    jobs = design() if jobs is None else jobs
     out={}
-    for name,seed,text,gold,foil in design():
-        d=Path('work8')/name
+    for name,seed,text,gold,foil in jobs:
+        d=Path(root)/name
         a=json.loads((d/'output.json').read_text())
         assert json.loads((d/'messages.json').read_text())==[dict(role='user',content=text)]
         c=a['choices'][0]
@@ -59,9 +60,10 @@ def export():
     return out
 
 
-def rows(data):
-    assert set(data)=={j[0] for j in design()} and len(data)==240
-    for name,seed,text,gold,foil in design():
+def rows(data,jobs=None):
+    jobs = design() if jobs is None else jobs
+    assert set(data)=={j[0] for j in jobs} and len(data)==len(jobs)
+    for name,seed,text,gold,foil in jobs:
         k,frame,arm=name.split('/')
         a=data[name]
         assert a['text']==text and a['params']==dict(model='default',seed=seed,temperature=.7,
