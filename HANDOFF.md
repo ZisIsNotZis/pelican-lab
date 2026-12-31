@@ -2,7 +2,7 @@
 
 从[行为理论与证据](THEORY.md)进入。[AGENTS.md](AGENTS.md) 给出研究主问题与判断标准。第六轮从外部候选区分误改和修复。第七轮已完成预算独立检验。第八、九轮已完成排版假说的探索与复核。当前发布包括以下跨任务资料。
 
-**固定探针上的后续（私有数据，未公开）**：第十轮词义与句式筛查（[DESIGN10.md](DESIGN10.md)，art10/）已完成，用 `python3 art_results.py` 重算；第十一轮近义词独立复验（[DESIGN11.md](DESIGN11.md)，art11/）已冻结对照、量表和判断标准，`art_confirm.py check|run`，结果未出。暂停与续接见 [PAUSE.md](PAUSE.md)。公开的去敏原图与逐评结果尚未整理。
+**绘画探针**　[筛查](DESIGN10.md)与[独立复验](ELEVENTH.md)均已完成，无需重跑。完整解压 [pelicans.zip](pelicans.zip) 后打开 index.html。保留仓库根目录的压缩包，运行 `python3 art_archive.py` 即可离线重算评分与中断批次差异。只有持有私有原件时才使用 build 参数。
 
 |轮次|题数与回执|入口|
 |---|---|---|
