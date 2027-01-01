@@ -11,6 +11,9 @@ def extract(number):
     from inference import read, parse_pair, parse, raster
     base = Path(f'art{number}')
     plan = list(confirm.comparisons)
+    if number == 12:
+        from art_compress import comparisons
+        plan=list(comparisons)
     if number == 10:
         plan = [('syntax',s,'none',k,'blank') for s in screen.seeds for k in screen.keys.split()[1:]]
         plan += [('syntax',s,'none','craft','thorough') for s in screen.seeds]
@@ -129,14 +132,15 @@ def sensitivity(rows,old):
 
 def build():
     data,images,costs = [],{},{}
-    for n in (10,11):
+    for n in (10,11,12):
         rows,pics,usage = extract(n)
         data.extend(rows)
         images.update(pics)
         costs.update(usage)
     raw = json.dumps(data,ensure_ascii=False).replace('<',r'\u003c')
     assert not re.search(r'192\.168\.|Bearer |/home/|https?://',raw,re.I)
-    page = Path('gallery11.html').read_text()
+    from art_history import history
+    page = Path('gallery11.html').read_text().replace('__HISTORY__',history())
     assert page.count('__DATA__')==1
     with zipfile.ZipFile('pelicans.zip','w',zipfile.ZIP_DEFLATED) as z:
         z.writestr('index.html',page.replace('__DATA__',raw))
@@ -145,7 +149,7 @@ def build():
         z.writestr('costs.json',json.dumps(costs))
         for name,pic in images.items():
             z.writestr(name,pic)
-        for f in ['rubric.txt','compare.txt','DESIGN10.md','DESIGN11.md']:
+        for f in ['rubric.txt','compare.txt','DESIGN10.md','DESIGN11.md','DESIGN12.md','TWELFTH.md','ELEVENTH.md','LANGUAGE.md','STRUCTURE.md','prompt_evidence.json','visual_a.csv','visual_b.csv']:
             z.write(f)
 
 if __name__=='__main__':
@@ -154,8 +158,8 @@ if __name__=='__main__':
     with zipfile.ZipFile('pelicans.zip') as z:
         rows = json.loads(z.read('pairs.json'))
         costs = json.loads(z.read('costs.json'))
-        assert len(rows)==94 and not z.testzip()
-        for n in (10,11):
+        assert len(rows)==146 and not z.testzip()
+        for n in (10,11,12):
             calls = [v for k,v in costs.items() if k.startswith(f'art{n}/')]
             print(n,len(calls),list(map(sum,zip(*calls))))
         sensitivity(rows,json.loads(z.read('interrupted.json')))
