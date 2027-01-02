@@ -59,7 +59,7 @@ def run(mode,suffix=False):
         templates[r['key']]=dict(prompt=p,tokens=ids)
     freeze(Path('templates.json'),templates)
     if mode=='check':
-        print({r['key']:len(templates[r['key']]['tokens']) for r in rows if r['n']==0})
+        print({r['key']:len(templates[r['key']]['tokens']) for r in rows if r['n']==rows[0]['n']})
         return
     def draw(r):
         generate(('count',r['seed'],r['effort'],r['cue']+(f"-{r['n']}" if suffix else ''),24576),r['user'],r['system'])
