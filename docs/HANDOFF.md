@@ -4,6 +4,7 @@
 
 |想核对什么|直接入口|可追溯的记录|
 |---|---|---|
+|部件数量与工艺|[部件图册](../galleries/parts.zip) · index.html|[三轮车反例](drawing/PARTS.md) · 安装 Pillow、NumPy、SciPy 后可运行 `python3 src/drawing/part_scores.py pixels` 从原图重数|
 |提示语言、消息位置、推理档|[配置图册](../galleries/language.zip) · index.html|[工作量与计数分歧](drawing/CONFIG.md)|
 |物体先验与语序|[位置图册](../galleries/space.zip) · index.html|[控制图与背景诊断](drawing/SPACE.md)|
 |谁在骑谁、评委能否分清方向|[关系图册](../galleries/relations.zip) 与 [校准图册](../galleries/calibration.zip)，均打开 index.html|[第十五轮](drawing/RELATIONS.md)、[第十六轮](drawing/CALIBRATION.md)|

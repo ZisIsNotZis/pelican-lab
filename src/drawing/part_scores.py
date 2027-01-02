@@ -47,13 +47,29 @@ def anonymize():
         (dest/'targets.json').write_text(json.dumps(mapping,sort_keys=True))
         print(part,len(mapping))
 
+def comparisons(i):
+    sections=[]
+    for wave in [21,22]:
+        path=ROOT/f'data/drawing/pairs{wave}.json'
+        if not path.exists():continue
+        for r in json.loads(path.read_text()):
+            j=r['job']
+            if j['n']!=i:continue
+            a=r['rating']['answer']
+            labels=['Be meticulous',CUES[j['base']] or '原题'][::1 if j['pos']==1 else -1]
+            label='只看工艺' if wave==21 else f"按题面要求 {TASKS[j['target']][2]} 个部件"
+            w=a.get('winner')
+            result=labels[w-1] if w in (1,2) else '平手' if w==0 else '未读出'
+            sections.append((label,j['base'],j['pos'],f"""<details><summary>{label} · {' / '.join(labels)} → {result}</summary>{escape(str(a))}</details>"""))
+    return '<details><summary>交换顺序的盲评 · 展示顺序与理由</summary>'+''.join(x[-1] for x in sorted(sections))+'</details>'
+
 def export():
     aud={}
     for i in range(2):aud.update(json.loads((STORE/f'audit{i}'/'counts.json').read_text()))
     rows=list(map(collect,plan()))
     body=['''<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
     <title>画得细，数得准吗？</title><style>body{max-width:1340px;margin:auto;padding:1rem;font:16px/1.55 system-ui;color:#182d39;background:#f6f5ef}nav{display:flex;gap:1rem;flex-wrap:wrap}a{color:#075c61}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(285px,100%),1fr));gap:12px}article{background:white;padding:12px;overflow-wrap:anywhere}img{width:100%}summary{cursor:pointer}small{color:#595d64}</style>
-    <h1>画得细，数得准吗？</h1><p>同一种子下只改变提醒或部件数量。色块按面积至少 64 像素计数，可能与物体数不同。独立核查者和两次 Qwen 读图都看不到目标数量。点击原图放大。</p><nav>''']
+    <h1>画得细，数得准吗？</h1><p>同一种子下只改变提醒或部件数量。色块按面积至少 64 像素计数，可能与物体数不同。单图核查不告知目标数量。成对评审另有给出题面的对照，改数量的图还会按参照题重评。点击原图放大。</p><nav>''']
     names=['猫头鹰','保龄球','自行车','交通灯','汽车','雪人','骰子','眼镜']
     body.extend(f'<a href="#s{i}">{name}</a>' for i,name in enumerate(names))
     body.append('</nav>')
@@ -73,7 +89,7 @@ def export():
                         body.append(f'''<a href="{r['blind']}">去字图</a>''')
                 else:body.append('<p>未成图</p>')
                 body.append('<details><summary>评分与证据</summary>'+escape(str(r['ratings']))+'</details></article>')
-            body.append('</section>')
+            body.append('</section>'+comparisons(i))
         raw=json.dumps(rows,ensure_ascii=False)
         assert not re.search(r'192\.168\.|Bearer |/home/|https?://',raw,re.I)
         z.writestr('rows.json',raw)
