@@ -4,6 +4,7 @@
 
 |想核对什么|直接入口|可追溯的记录|
 |---|---|---|
+|细节、结构、交付与功能特征|[70 对换位比较](../galleries/details.zip) · [八件物体](../galleries/features.zip) · index.html|[预设和实测](drawing/DETAILS.md) · [逐次判断](../data/drawing/pairs26.json)|
 |位置与承载的外推|[第 25 轮图册](../galleries/layout.zip) · [四轮交互汇总](drawing/overview.html)|[六组新物体](drawing/LAYOUT.md) · `python3 src/drawing/support_scores.py layout pixels`|
 |承载方向、语态和颜色|[原图](../galleries/support.zip) · [换色](../galleries/swap.zip) · index.html|[两轮对照](drawing/SUPPORT.md) · `python3 src/drawing/support_scores.py pixels`，换色另加 `swap`|
 |部件数量与工艺|[部件图册](../galleries/parts.zip) · index.html|[三轮车反例](drawing/PARTS.md) · 安装 Pillow、NumPy、SciPy 后可运行 `python3 src/drawing/part_scores.py pixels` 从原图重数|
