@@ -10,7 +10,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parent
 CHECKS = {
-    'art': ['calibration_scores.py', 'relation_scores.py relations.zip', 'art_archive.py', 'visual_audit.py', 'audit_art.py', 'prompt_audit.py'],
+    'art': ['color_probe.py', 'space_scores.py', 'calibration_scores.py', 'relation_scores.py relations.zip', 'art_archive.py', 'visual_audit.py', 'audit_art.py', 'prompt_audit.py'],
     'transfer': ['study5.py', 'audit4.py', 'study6.py', 'study6.py --second',
                  'study6.py --wide', 'compare6.py', 'study7.py', 'sensitivity7.py',
                  'study8.py', 'study9.py', 'audit_transfer.py', 'prepare4.py'],

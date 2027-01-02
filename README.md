@@ -19,6 +19,8 @@
 
 [新一阶段研究](docs/drawing/RELATIONS.md)开始检验画面是否忠实于题意。把骑手和坐骑交换，八张有效图中七张被两次读成鸟骑车，还有一张[车架叠在鸟身上](docs/drawing/CALIBRATION.md)。对打架和同类骑乘的判断分歧很大，仍需校准。[下载五种关系的盲评图册](galleries/relations.zip)，解压后打开 index.html。
 
+把气球放在潜艇下方，八幅反常位置图却都读对了。反常位置与反常骑乘有何区别？[看新画题和评委误读的反例](docs/drawing/SPACE.md)。
+
 ## 哪些规律经得起检验？
 
 | 问题 | 结果 |
