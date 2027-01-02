@@ -4,6 +4,7 @@
 
 |想核对什么|直接入口|可追溯的记录|
 |---|---|---|
+|提示语言、消息位置、推理档|[配置图册](../galleries/language.zip) · index.html|[工作量与计数分歧](drawing/CONFIG.md)|
 |物体先验与语序|[位置图册](../galleries/space.zip) · index.html|[控制图与背景诊断](drawing/SPACE.md)|
 |谁在骑谁、评委能否分清方向|[关系图册](../galleries/relations.zip) 与 [校准图册](../galleries/calibration.zip)，均打开 index.html|[第十五轮](drawing/RELATIONS.md)、[第十六轮](drawing/CALIBRATION.md)|
 |词义、句式、标点、位置、组合|[图册](../galleries/pelicans.zip) · index.html|[第十轮](drawing/DESIGN10.md)、[第十一轮](drawing/ELEVENTH.md)、[第十二轮](drawing/TWELFTH.md)、[第十三、十四轮](drawing/POSITION.md)|
