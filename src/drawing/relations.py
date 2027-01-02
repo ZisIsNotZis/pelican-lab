@@ -40,8 +40,18 @@ def parse(a):
     assert all(type(j[k])==int and -1<=j[k]<=3 for k in ('pelicans','bicycles'))
     assert j['action'] in ('riding','fighting','other','unclear')
     assert all(j[k] in ('pelican','bicycle','other','unclear','none') for k in ('rider','mount'))
-    assert len(j['scores'])==4 and all(type(x)==int and 0<=x<=4 for x in j['scores'])
-    assert isinstance(j['evidence'],str) and 0<=j['confidence']<=1
+    if isinstance(j['scores'],dict):
+        j['scores_raw']=j['scores']
+        j['scores']=[j['scores'][k] for k in ('recognizable_subjects','spatial_coherence','composition','visual_finish')]
+    if not isinstance(j['scores'],list):
+        j['scores_raw']=j['scores']
+        j['scores']=None
+    else:
+        assert len(j['scores'])==4 and all(type(x)==int and 0<=x<=4 for x in j['scores'])
+    assert isinstance(j['evidence'],str)
+    if type(j.get('confidence')) not in (int,float) or not 0<=j['confidence']<=1:
+        j['confidence_raw']=j.get('confidence')
+        j['confidence']=None
     return j
 
 def run(mode):
@@ -85,7 +95,7 @@ def run(mode):
         image='data:image/png;base64,'+base64.b64encode(pic.read_bytes()).decode()
         content=[dict(type='text',text=JUDGE),dict(type='image_url',image_url=dict(url=image))]
         a=ask(d/f'judge{i}.json',[dict(role='user',content=content)],(91103,92311)[i],'none',1024)
-        parse(a)
+        # Validate the entire batch after capture, without selective retries.
     def submit(fn,jobs):
         check()
         slots=requests.get(HOST+'/slots',timeout=20).json()
