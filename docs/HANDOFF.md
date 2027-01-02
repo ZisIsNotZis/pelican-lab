@@ -4,6 +4,7 @@
 
 |想核对什么|直接入口|可追溯的记录|
 |---|---|---|
+|谁在骑谁、评委能否分清方向|[关系图册](../galleries/relations.zip) 与 [校准图册](../galleries/calibration.zip)，均打开 index.html|[第十五轮](drawing/RELATIONS.md)、[第十六轮](drawing/CALIBRATION.md)|
 |词义、句式、标点、位置、组合|[图册](../galleries/pelicans.zip) · index.html|[第十轮](drawing/DESIGN10.md)、[第十一轮](drawing/ELEVENTH.md)、[第十二轮](drawing/TWELFTH.md)、[第十三、十四轮](drawing/POSITION.md)|
 |空白、字母、早期筛查、绘画量表|[早期图册](../galleries/third.zip) · third.html 和 second.html|[语言分析](drawing/LANGUAGE.md)、[早期记录](../data/drawing/prompt_evidence.json)、[八维量表](../src/drawing/rubric.txt)|
 |机械结构与评委误判|[结构盲核](drawing/STRUCTURE.md)|[正序](../data/drawing/visual_a.csv)、[逆序](../data/drawing/visual_b.csv)，图号按程序打乱，非种子|

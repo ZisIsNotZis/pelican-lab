@@ -17,7 +17,7 @@
 
 ## 如果改成自行车骑鹈鹕呢？
 
-[新一阶段研究](docs/drawing/RELATIONS.md)开始检验画面是否忠实于题意。把骑手和坐骑交换，八张有效图都被独立核查者读成了鸟骑车。对打架和同类骑乘的判断分歧很大，仍需校准。[下载五种关系的盲评图册](galleries/relations.zip)，解压后打开 index.html。
+[新一阶段研究](docs/drawing/RELATIONS.md)开始检验画面是否忠实于题意。把骑手和坐骑交换，八张有效图中七张被两次读成鸟骑车，还有一张[车架叠在鸟身上](docs/drawing/CALIBRATION.md)。对打架和同类骑乘的判断分歧很大，仍需校准。[下载五种关系的盲评图册](galleries/relations.zip)，解压后打开 index.html。
 
 ## 哪些规律经得起检验？
 
