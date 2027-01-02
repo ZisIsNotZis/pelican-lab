@@ -27,6 +27,8 @@
 
 **茶壶能托着茶碟吗？** 同一个意思，换成被动句，茶碟就从壶底到了壶顶。六组物体换色后，原来的五次方向错误全部重现。加细致句，首轮平均输出翻倍，严格通过仍是 17/24。[看茶壶原图与换色检验](docs/drawing/SUPPORT.md)
 
+**换六组物体，被动句的优势没有稳定复现。** 21 幅上下摆对的承载图里，8 幅没看出有效接触。[看背包托长凳](docs/drawing/LAYOUT.md) · [下载四轮 70 对作品的交互汇总](https://github.com/ZisIsNotZis/pelican-lab/raw/main/docs/drawing/overview.html)
+
 ## 哪些规律经得起检验？
 
 | 问题 | 结果 |
