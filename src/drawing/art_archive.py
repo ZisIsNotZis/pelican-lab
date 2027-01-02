@@ -11,6 +11,12 @@ def extract(number):
     from inference import read, parse_pair, parse, raster
     base = Path(f'art{number}')
     plan = list(confirm.comparisons)
+    if number == 14:
+        from combination import comparisons,texts
+        plan=list(comparisons)
+    if number == 13:
+        from placement import comparisons,texts
+        plan=list(comparisons)
     if number == 12:
         from art_compress import comparisons
         plan=list(comparisons)
@@ -33,9 +39,14 @@ def extract(number):
             dirs.append(d)
             f = d/'output.json'
             receipt(f,s,16384)
-            prompt = screen.P[key]
+            if number in (13,14):
+                user=texts[key]
+                prompt=user.replace(screen.TASK,'[题目]') if key=='last' else user[:-len(screen.TASK)]
+            else:
+                prompt=screen.P[key]
+                user=prompt+screen.TASK
             assert read(d/'messages.json') == [dict(role='system',content='Return only SVG.'),
-                                                dict(role='user',content=prompt+screen.TASK)]
+                                                dict(role='user',content=user)]
             n,out,sec = seen[str(f)]
             assert n==len(read(base/'templates.json')[key]['tokens'])
             name = ''
@@ -88,7 +99,7 @@ def summarize(data):
         valid = [sum(bool(r[side]['image']) for r in rows) for side in ('left','right')]
         order = list(map(mean,zip(*gaps)))
         print(*key,'valid',valid,'W/L',w,l,'mean',round(mean(diffs),3),'p',round(p,5),
-              'pass',p<=.05 and mean(diffs)>=6.25 and min(order)>0 and valid[0]>=valid[1],
+              'passes comparison', (w==6 if key[0]==13 else p<=.05) and mean(diffs)>=6.25 and min(order)>0 and valid[0]>=valid[1],
               'order',order,'both',sum(min(g)>0 for g in gaps),'flip',sum(x*y<0 for x,y in gaps),
               'dims',[round(mean(c),2) for c in zip(*dimensions)],
               'nonwins',[(r['seed'],d) for r,d in zip(rows,diffs) if d<=0])
@@ -132,7 +143,7 @@ def sensitivity(rows,old):
 
 def build():
     data,images,costs = [],{},{}
-    for n in (10,11,12):
+    for n in (10,11,12,13,14):
         rows,pics,usage = extract(n)
         data.extend(rows)
         images.update(pics)
@@ -149,7 +160,7 @@ def build():
         z.writestr('costs.json',json.dumps(costs))
         for name,pic in images.items():
             z.writestr(name,pic)
-        for f in ['rubric.txt','compare.txt','DESIGN10.md','DESIGN11.md','DESIGN12.md','TWELFTH.md','ELEVENTH.md','LANGUAGE.md','STRUCTURE.md','prompt_evidence.json','visual_a.csv','visual_b.csv']:
+        for f in ['rubric.txt','compare.txt','DESIGN10.md','DESIGN11.md','DESIGN12.md','DESIGN13.md','DESIGN14.md','POSITION.md','TWELFTH.md','ELEVENTH.md','LANGUAGE.md','STRUCTURE.md','prompt_evidence.json','visual_a.csv','visual_b.csv']:
             z.write(f)
 
 if __name__=='__main__':
@@ -158,8 +169,8 @@ if __name__=='__main__':
     with zipfile.ZipFile('pelicans.zip') as z:
         rows = json.loads(z.read('pairs.json'))
         costs = json.loads(z.read('costs.json'))
-        assert len(rows)==146 and not z.testzip()
-        for n in (10,11,12):
+        assert len(rows)==215 and not z.testzip()
+        for n in (10,11,12,13,14):
             calls = [v for k,v in costs.items() if k.startswith(f'art{n}/')]
             print(n,len(calls),list(map(sum,zip(*calls))))
         sensitivity(rows,json.loads(z.read('interrupted.json')))

@@ -1,0 +1,35 @@
+# 从结论回到证据
+
+先读[研究问题与结论](QUESTIONS.md)。看图或重算均无需模型服务。下载压缩包后完整解压，浏览器打开包内首页，保留图片子目录。
+
+|想核对什么|直接入口|可追溯的记录|
+|---|---|---|
+|词义、句式、标点、位置、组合|[图册](../galleries/pelicans.zip) · index.html|[第十轮](drawing/DESIGN10.md)、[第十一轮](drawing/ELEVENTH.md)、[第十二轮](drawing/TWELFTH.md)、[第十三、十四轮](drawing/POSITION.md)|
+|空白、字母、早期筛查、绘画量表|[早期图册](../galleries/third.zip) · third.html 和 second.html|[语言分析](drawing/LANGUAGE.md)、[早期记录](../data/drawing/prompt_evidence.json)、[八维量表](../src/drawing/rubric.txt)|
+|机械结构与评委误判|[结构盲核](drawing/STRUCTURE.md)|[正序](../data/drawing/visual_a.csv)、[逆序](../data/drawing/visual_b.csv)，图号按程序打乱，非种子|
+|提示是否跨任务有效|[跨任务图册](../galleries/transfer.zip) · dashboard.html|[五域](transfer/FOURTH.md)、[对象任务](transfer/FIFTH.md)、[候选纠错](transfer/SIXTH.md)、[独立复验](transfer/SEVENTH.md)、[排版](transfer/FORMAT.md)|
+
+## 复算
+
+在仓库根目录用 Python 3.11 或更新版本。默认只重算绘画，使用标准库，无需安装依赖。
+
+```sh
+python3 reproduce.py
+```
+
+第十二轮应看到 `12 trim blank` 胜负 12/1、`12 trim filler3` 胜负 10/1，后者另有两平。检查第十一轮时应看到 39 对重叠样本有 7 对方向相反。第十三轮的 `last`、`repeat`、`mix` 和 `extra` 分别指题后、重复、组合和中性加行。
+
+跨任务复核需要另装依赖。使用隔离环境后运行以下命令。把 transfer 换成 all 可以同时复核绘画。
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 reproduce.py transfer
+```
+
+应看到第四至九轮共 1872 份回执、2111874 个已记录 token，其中包括匿名评分、重复抽样和不同实验条件。四次中断请求用量未知。写作沿用冻结评分，程序不会重新评审作品。
+
+## 数据与程序
+
+- `galleries/` 保存离线图册。最新图册的 pairs.json 以左图和右图记录每一对，mode 保留展示次序。AB 为先左后右，BA 为先右后左。无效图记零。costs.json 保留输入、输出和秒数。interrupted.json 保存第十一轮服务升级前收到的评分，未混入主结果。
+- `data/` 按绘画与跨任务拆分，保留去敏回执和早期快照。`docs/` 中预设与报告按研究主题归档。旧报告保留当时的判断，当前结论以[问题综述](QUESTIONS.md)为准。
+- `src/` 保存采集、评分和图册生成程序。根目录的 reproduce.py 在临时目录还原历史脚本所需的相对路径，退出时清理。公开数据可复核评分与用量，无法重建私有服务、完整推理正文或完全相同的采样。生成阶段需要私有环境，不属于离线复算。

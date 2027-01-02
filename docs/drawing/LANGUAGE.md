@@ -40,4 +40,4 @@
 
 ## 证据边界
 
-[前三轮去敏记录](prompt_evidence.json)保存模板、实际前缀、用量和可恢复的对原题换位分差。运行 python3 prompt_audit.py 查看。第十至十二轮见[图册](pelicans.zip)。[结构盲核](STRUCTURE.md)表明额外工作有时能落到传动部件上，但脚踏接触仍难判。其他工作中的[迁移研究](THEORY.md)使用了不同提示和评分规则，不能用来证明这条绘画短句能普遍提升工作质量。
+[前三轮去敏记录](../../data/drawing/prompt_evidence.json)保存模板、实际前缀、用量和可恢复的对原题换位分差。运行 python3 reproduce.py art 查看。第十至十四轮见[图册](../../galleries/pelicans.zip)。[结构盲核](STRUCTURE.md)表明额外工作有时能落到传动部件上，但脚踏接触仍难判。其他工作中的[迁移研究](../transfer/THEORY.md)使用了不同提示和评分规则，不能用来证明这条绘画短句能普遍提升工作质量。

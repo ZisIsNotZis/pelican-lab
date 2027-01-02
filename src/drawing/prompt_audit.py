@@ -24,6 +24,11 @@ def export():
             rows.append(dict(id=d.name,config=config,prefix=prefix,input=u['prompt_tokens'],
                 output=u['completion_tokens'],reasoning=u['completion_tokens_details']['reasoning_tokens'],
                 valid=(d/'image.png').exists(),stop=a['choices'][0]['finish_reason']))
+    from judge import parse
+    for r in rows:
+        d=Path('runs')/r['id']
+        if d.is_dir() and r['valid']:
+            r['absolute']=[parse(json.loads(f.read_text()))['scores'] for f in sorted(d.glob('judge?.json'))]
     assert len(rows)==257
     import os
     from inference import paired
