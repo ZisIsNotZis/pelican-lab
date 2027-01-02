@@ -1,10 +1,10 @@
 from judge import *
 P.update(line='\n',own='Own it.\n',best='Do your best.\n',self='I care.\n',neg="Don't settle.\n",pro="You're a professional.\n")
-def generate(job, user_text=None):
+def generate(job, user_text=None, system_text='Return only SVG.'):
  phase,seed,effort,key,limit=job
  d=Path('second')/f'{phase}-{seed}-{effort}-{key}'
  d.mkdir(parents=True,exist_ok=True)
- msg=[dict(role='system',content='Return only SVG.'),dict(role='user',content=user_text if user_text is not None else P[key]+TASK)]
+ msg=[dict(role='system',content=system_text),dict(role='user',content=user_text if user_text is not None else P[key]+TASK)]
  (d/'messages.json').write_text(json.dumps(msg))
  a=ask(d/'output.json',msg,seed,effort,limit)
  s=a['choices'][0]['message']['content'] or ''
