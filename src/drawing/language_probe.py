@@ -38,7 +38,7 @@ def freeze(f,data):
     if f.exists():assert json.loads(f.read_text())==data
     else:f.write_text(json.dumps(data,ensure_ascii=False,indent=1))
 
-def run(mode):
+def run(mode,suffix=False):
     import requests
     ask,workers=setup()
     from lab import HOST
@@ -62,7 +62,7 @@ def run(mode):
         print({r['key']:len(templates[r['key']]['tokens']) for r in rows if r['n']==0})
         return
     def draw(r):
-        generate(('count',r['seed'],r['effort'],r['cue'],24576),r['user'],r['system'])
+        generate(('count',r['seed'],r['effort'],r['cue']+(f"-{r['n']}" if suffix else ''),24576),r['user'],r['system'])
     def evaluate(job):
         r,i=job;d=folder(r)
         f=d/'blind.png' if (d/'blind.png').exists() else d/'image.png'
