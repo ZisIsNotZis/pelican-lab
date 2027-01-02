@@ -1,10 +1,12 @@
 # 从结论回到证据
 
-先读[研究问题与结论](QUESTIONS.md)。看图或重算均无需模型服务。下载压缩包后完整解压，浏览器打开包内首页，保留图片子目录。
+下载[离线看板](https://github.com/ZisIsNotZis/pelican-lab/raw/main/docs/drawing/dashboard.html)，保存后用浏览器打开。图表、示例原图和筛选不依赖网络。完整图册按需另下。也可先读[研究问题与结论](QUESTIONS.md)。看图或重算均无需模型服务。下载压缩包后完整解压，浏览器打开包内首页，保留图片子目录。
 
 |想核对什么|直接入口|可追溯的记录|
 |---|---|---|
 |细节、结构、交付与功能特征|[70 对换位比较](../galleries/details.zip) · [八件物体](../galleries/features.zip) · index.html|[预设和实测](drawing/DETAILS.md) · [逐次判断](../data/drawing/pairs26.json)|
+|近义词的独立复验|[48 幅与反序交付核查](../galleries/confirmation.zip)|[第 29 轮](drawing/CONFIRMATION.md)|
+|单问与联评的差别|[交付筛选](../galleries/details.zip)|[第 28 轮](drawing/DELIVERY.md) · [逐次判断](../data/drawing/pairs28.json)|
 |位置与承载的外推|[第 25 轮图册](../galleries/layout.zip) · [四轮交互汇总](drawing/overview.html)|[六组新物体](drawing/LAYOUT.md) · `python3 src/drawing/support_scores.py layout pixels`|
 |承载方向、语态和颜色|[原图](../galleries/support.zip) · [换色](../galleries/swap.zip) · index.html|[两轮对照](drawing/SUPPORT.md) · `python3 src/drawing/support_scores.py pixels`，换色另加 `swap`|
 |部件数量与工艺|[部件图册](../galleries/parts.zip) · index.html|[三轮车反例](drawing/PARTS.md) · 安装 Pillow、NumPy、SciPy 后可运行 `python3 src/drawing/part_scores.py pixels` 从原图重数|
@@ -37,6 +39,6 @@ python3 reproduce.py transfer
 
 ## 数据与程序
 
-- `galleries/` 保存离线图册。最新图册的 pairs.json 以左图和右图记录每一对，mode 保留展示次序。AB 为先左后右，BA 为先右后左。无效图记零。costs.json 保留输入、输出和秒数。interrupted.json 保存第十一轮服务升级前收到的评分，未混入主结果。
+- `galleries/` 保存离线图册。pelicans.zip 的 pairs.json 以左图和右图记录每一对，mode 保留展示次序。AB 为先左后右，BA 为先右后左。a 和 b 已按作品还原，不能根据 mode 再交换。无效图记零。costs.json 保留输入、输出和秒数。interrupted.json 保存第十一轮服务升级前收到的评分，未混入主结果。
 - `data/` 按绘画与跨任务拆分，保留去敏回执和早期快照。`docs/` 中预设与报告按研究主题归档。旧报告保留当时的判断，当前结论以[问题综述](QUESTIONS.md)为准。
 - `src/` 保存采集、评分和图册生成程序。根目录的 reproduce.py 在临时目录还原历史脚本所需的相对路径，退出时清理。公开数据可复核评分与用量，无法重建私有服务、完整推理正文或完全相同的采样。生成阶段需要私有环境，不属于离线复算。

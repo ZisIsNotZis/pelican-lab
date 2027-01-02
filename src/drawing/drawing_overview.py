@@ -28,7 +28,7 @@ def build(folder):
 def report(records):
     html=['''<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>三个 token 改变了什么？</title>
 <style>body{font:16px/1.6 system-ui;max-width:960px;margin:auto;padding:1rem;color:#14384b;background:#faf9f3}details{background:white;padding:1rem;margin:.6rem 0}summary{cursor:pointer}i{background:#087969;display:inline-block;height:12px}b{color:#a33d20}table{width:100%;text-align:right}td:first-child,th:first-child{text-align:left}</style>
-<h1>三个 token 改变了什么？</h1><p>Be meticulous 对原题，固定 none 档。按对象族平均，展开看每一题。横条表示每族可见输出增加量。工艺为两次单图评分的平均差，每项满分 4。正数偏向细致句。缺少完整数组的配对记为缺测。</p>
+<h1>三个 token 改变了什么？</h1><p>Be meticulous 对原题，固定 none 档。按对象族平均，展开看每一题。横条表示每族可见输出增加量，整行宽度代表 4000 token。工艺为两次单图评分的平均差，每项满分 4。正数偏向细致句。缺少完整数组的配对记为缺测。</p>
 <p>26 族共 70 对。只比较同组两幅，评审题面随实验改变。工艺没有直接衡量是否完成任务。换色复验与其他推理档未重复计入。</p>''']
     families=[]
     for label,k in dict.fromkeys((r[0],r[1]) for r in records):
@@ -38,7 +38,7 @@ def report(records):
         scores=[mean(r[4][i] for r in valid) for i in range(4)] if valid else None
         families.append((delta,scores))
         quality=f'{sum(scores)*100/16:+.1f} 分' if scores else '缺测'
-        html.append(f'<details><summary>{label} {k+1} · {delta:+.0f} token · 工艺 {quality} <i style="width:{min(40,abs(delta)/100):.1f}%"></i></summary>')
+        html.append(f'<details><summary>{label} {k+1} · {delta:+.0f} token · 工艺 {quality} <br><i style="width:{abs(delta)/40:.1f}%"></i></summary>')
         for _,_,task,d,s in group:
             score=' / '.join(f'{x:+.1f}' for x in s) if s[0]!=None else '缺测'
             html.append(f'<p>{escape(task)}<br>{d:+} token · 辨识 / 几何 / 构图 / 完成度 {score}</p>')

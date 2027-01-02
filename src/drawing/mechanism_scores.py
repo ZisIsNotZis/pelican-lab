@@ -3,9 +3,19 @@ from pathlib import Path
 from statistics import mean
 import json,sys,zipfile,hashlib,re
 from html import escape
-from mechanism_probe import STORE,ITEMS,TASKS,CUES,plan,question,folder
+CONFIRM='confirm' in sys.argv
+if CONFIRM:
+    from confirmation_probe import STORE,ITEMS,TASKS,CUES,plan,question,folder
+else:
+    from mechanism_probe import STORE,ITEMS,TASKS,CUES,plan,question,folder
 from language_scores import craft,visible,parse,ROOT
 from part_scores import sign
+
+def order(n,side):
+    import random
+    ids=list(range(16))
+    random.Random(29053).shuffle(ids)
+    return ['blank','new'][::-1 if (ids.index(n)%2)^side else 1]
 
 def anonymize():
     for side in (0,1):
@@ -21,6 +31,17 @@ def anonymize():
             mapping[key]=ITEMS[r['n']]
         (dest/'items.json').write_text(json.dumps(mapping,sort_keys=True))
         print(side,len(mapping))
+        if CONFIRM:
+            dest=STORE/f'compare{side}'
+            dest.mkdir(exist_ok=True)
+            jobs={}
+            for n,(task,_) in enumerate(TASKS):
+                key=hashlib.sha256(f'order29/{side}/{n}'.encode()).hexdigest()[:16]
+                jobs[key]=task
+                for i,k in enumerate(order(n,side)):
+                    path=folder(next(r for r in plan() if r['n']==n and r['cue']==k))/'image.png'
+                    if path.exists():(dest/f'{key}-{i+1}.png').write_bytes(path.read_bytes())
+            (dest/'pairs.json').write_text(json.dumps(jobs,sort_keys=True))
 
 def reads(r):
     if not r['image']:return [[0]*4]*3
@@ -69,6 +90,20 @@ def export(path):
                 else:html.append('未成图')
                 html.append('</article>')
             html.append('</section>')
+            if CONFIRM:
+                r=next(r for r in rows if r['n']==n and r['cue']=='new')
+                r['comparisons']=[]
+                for side in (0,1):
+                    key=hashlib.sha256(f'order29/{side}/{n}'.encode()).hexdigest()[:16]
+                    result=json.loads((STORE/f'compare{side}'/'votes.json').read_text())[key]
+                    assert result[0] in (0,1,2) and isinstance(result[1],str)
+                    sequence=order(n,side)
+                    for i,k in enumerate(sequence):
+                        item=next(a for a in rows if a['n']==n and a['cue']==k)
+                        if item['image']:
+                            assert hashlib.sha256((STORE/f'compare{side}'/f'{key}-{i+1}.png').read_bytes()).hexdigest()==item['digest']
+                    r['comparisons'].append(dict(order=sequence,winner=result[0],reason=result[1]))
+                html.append('<details><summary>两位匿名核查者的交付选择（blank 为原题，new 为新词，0 为平局）</summary>'+escape(str(r['comparisons']))+'</details>')
         data=json.dumps(rows,ensure_ascii=False)
         assert not re.search(r'192\.168\.|Bearer |/home/|https?://',data,re.I)
         z.writestr('rows.json',data)
@@ -78,9 +113,9 @@ def export(path):
 def audit(path):
     with zipfile.ZipFile(path) as z:
         rows=json.loads(z.read('rows.json'))
-        assert len(rows)==40 and z.testzip() is None
+        assert len(rows)==len(TASKS)*len(CUES) and z.testzip() is None
         templates=json.loads(z.read('templates.json'))
-        assert json.loads(z.read('questions.json'))==[question(i) for i in range(8)]
+        assert json.loads(z.read('questions.json'))==[question(i) for i in range(len(TASKS))]
         for r,t in zip(rows,plan()):
             assert all(r[k]==v for k,v in t.items())
             assert r['params']==dict(model='default',temperature=.7,top_p=.95,seed=t['seed'],max_tokens=24576,reasoning_effort='none',stream=False)
@@ -99,6 +134,21 @@ def audit(path):
         assert all(a['inputs']-b['inputs']==3*bool(CUES[c]) for a,b in zip(g,groups['blank']))
         scores=[craft(r) for r in g if craft(r)!=None]
         print(c,[total(r) for r in g],sum(map(total,g)),sum(total(r,2) for r in g),round(mean(map(visible,g)),1),round(mean(r['seconds'] for r in g),2),len(scores),round(mean(scores),2) if scores else None)
+    if CONFIRM:
+        from collections import Counter
+        for b in ('blank','neutral'):
+            for f in (total,visible):
+                d=[f(r)-f(a) for r,a in zip(groups['new'],groups[b])]
+                print(b,f.__name__,d,'family',sign([x+y for x,y in zip(d[:8],d[8:])]))
+        outcomes=[]
+        for r in groups['new']:
+            votes=[]
+            for side,a in enumerate(r['comparisons']):
+                assert a['order']==order(r['n'],side) and a['winner'] in (0,1,2)
+                votes.append(a['order'][a['winner']-1] if a['winner'] else 'tie')
+            outcomes.append(votes[0] if votes[0]==votes[1] else 'split')
+        print('delivery',outcomes,Counter(outcomes))
+        return
     for c in ('en','new'):
         for b in ('blank','neutral','verbose'):
             print(c,b,'features',sign([total(x)-total(y) for x,y in zip(groups[c],groups[b])]),'length',sign([visible(x)-visible(y) for x,y in zip(groups[c],groups[b])]))
@@ -106,6 +156,7 @@ def audit(path):
 if __name__=='__main__':
     if 'anonymize' in sys.argv:anonymize()
     else:
-        path=Path('features.zip') if Path('features.zip').exists() else ROOT/'galleries/features.zip'
+        name='confirmation.zip' if CONFIRM else 'features.zip'
+        path=Path(name) if Path(name).exists() else ROOT/'galleries'/name
         if 'export' in sys.argv:export(path)
         audit(path)
